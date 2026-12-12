@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="219px" preserveAspectRatio="none" style="width:1214px;height:219px;" version="1.1" viewBox="0 0 1214 219" width="1214px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="250" x="488" y="12.5938">ShowPulse v1-initial (before refactoring)</text><!--MD5=[63e65fea6e6323eafba8cb4839dde409]
+cluster cat--><polygon fill="#FFFFFF" points="22,49.7295,32,39.7295,284,39.7295,284,184.7295,274,194.7295,22,194.7295,22,49.7295" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="274" x2="283" y1="49.7295" y2="40.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="22" x2="274" y1="49.7295" y2="49.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="274" x2="274" y1="49.7295" y2="194.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="103" x="97.5" y="65.3232">catalog-service</text><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="118" x="90" y="81.0527">(1 class, 263 lines)</text><!--MD5=[9892c6f77c442752088fcf6c309c0000]
+cluster sub--><polygon fill="#FFFFFF" points="498,59.7295,508,49.7295,781,49.7295,781,178.7295,771,188.7295,498,188.7295,498,59.7295" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="771" x2="780" y1="59.7295" y2="50.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="498" x2="771" y1="59.7295" y2="59.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="771" x2="771" y1="59.7295" y2="188.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="134" x="568.5" y="75.3232">subscription-service</text><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="118" x="576.5" y="91.0527">(1 class, 223 lines)</text><!--MD5=[2cc8b7f41a920b707e47dc3831753408]
+cluster not--><polygon fill="#FFFFFF" points="966,59.7295,976,49.7295,1192,49.7295,1192,178.7295,1182,188.7295,966,188.7295,966,59.7295" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1182" x2="1191" y1="59.7295" y2="50.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="966" x2="1182" y1="59.7295" y2="59.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1182" x2="1182" y1="59.7295" y2="188.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="129" x="1010.5" y="75.3232">notification-service</text><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="116" x="1017" y="91.0527">(1 class, 153 lines)</text><!--MD5=[6377be883f12643b62e189b60fe92e84]
+entity ch--><rect fill="#FFFFFF" height="82.918" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="230" x="38" y="95.2295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="33" y="100.2295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="33" y="168.1475"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="188" x="48" y="117.8232">handle(): 76-line if/else router</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="210" x="48" y="133.5527">+ TVmaze HTTP + JSON mapping</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="146" x="48" y="149.2822">+ cache map + tracking</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="122" x="48" y="165.0117">+ RabbitMQ publish</text><!--MD5=[b8de523b24ec101758821f27a12ea43c]
+entity sh--><rect fill="#FFFFFF" height="67.1885" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="251" x="514" y="105.2295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="509" y="110.2295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="509" y="162.418"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="146" x="524" y="127.8232">handle(): 98-line router</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="231" x="524" y="143.5527">+ validation + storage as ObjectNode</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="176" x="524" y="159.2822">+ inline RabbitMQ consumer</text><!--MD5=[c839087587149c1e812f66554cb4e4de]
+entity nh--><rect fill="#FFFFFF" height="67.1885" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="194" x="982" y="105.2295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="977" y="110.2295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="977" y="162.418"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="146" x="992" y="127.8232">handle(): 86-line router</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="174" x="992" y="143.5527">+ duplicate / quiet-hours ifs</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="105" x="992" y="159.2822">+ channel if/else</text><!--MD5=[b9d857a6b4e7dd2eae11b95bc8cc19e6]
+link sh to ch--><path d="M557.8,172.2895 C533.83,180.6795 507.23,188.4995 482,192.7295 C402.22,206.1095 379.54,207.4595 300,192.7295 C284.28,189.8195 268.06,185.2795 252.41,180.0195 " fill="none" id="sh-&gt;ch" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="247.57,178.3695,254.795,185.0627,252.3019,179.9849,257.3797,177.4917,247.57,178.3695" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="180" x="301" y="189.3232">sync POST /shows/{id}/track</text><!--MD5=[77820fa718488af41f76aafe38db7514]
+link ch to sh--><path d="M268.21,137.1995 C340.2,137.4995 433.36,137.8795 508.23,138.1895 " fill="none" id="ch-&gt;sh" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="513.58,138.2095,504.5915,134.1838,508.58,138.1952,504.5686,142.1838,513.58,138.2095" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="149" x="316.5" y="134.3232">RabbitMQ episode.aired</text><!--MD5=[4d1cefddf64fd8327d36afe33c23db2e]
+link sh to nh--><path d="M765.28,138.7295 C832.23,138.7295 913.66,138.7295 976.65,138.7295 " fill="none" id="sh-&gt;nh" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="981.92,138.7295,972.92,134.7295,976.92,138.7295,972.92,142.7295,981.92,138.7295" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="151" x="798" y="119.3232">sync POST /notifications</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="121" x="813" y="135.0527">(once per follower)</text><!--MD5=[0a1df8fbedb9ad8c8f8b5b90acb08319]
+@startuml v1-structure
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title ShowPulse v1-initial (before refactoring)
+left to right direction
+node "catalog-service\n(1 class, 263 lines)" as cat {
+  component "handle(): 76-line if/else router\n+ TVmaze HTTP + JSON mapping\n+ cache map + tracking\n+ RabbitMQ publish" as ch
+}
+node "subscription-service\n(1 class, 223 lines)" as sub {
+  component "handle(): 98-line router\n+ validation + storage as ObjectNode\n+ inline RabbitMQ consumer" as sh
+}
+node "notification-service\n(1 class, 153 lines)" as not {
+  component "handle(): 86-line router\n+ duplicate / quiet-hours ifs\n+ channel if/else" as nh
+}
+sh - -> ch : sync POST /shows/{id}/track
+ch - -> sh : RabbitMQ episode.aired
+sh - -> nh : sync POST /notifications\n(once per follower)
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

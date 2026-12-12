@@ -1,0 +1,39 @@
+[
+  {
+    "score": 0.9,
+    "show": {
+      "id": 44933,
+      "url": "https://www.tvmaze.com/shows/44933/severance",
+      "name": "Severance",
+      "type": "Scripted",
+      "language": "English",
+      "genres": ["Drama", "Science-Fiction", "Mystery"],
+      "status": "Running",
+      "runtime": null,
+      "averageRuntime": 49,
+      "premiered": "2022-02-18",
+      "ended": null,
+      "schedule": { "time": "", "days": ["Friday"] },
+      "rating": { "average": 8.4 },
+      "network": null,
+      "webChannel": { "id": 310, "name": "Apple TV", "country": null },
+      "image": { "medium": "https://static.tvmaze.com/uploads/images/medium_portrait/1/1.jpg" },
+      "summary": "<p><b>Severance</b> follows office workers whose work and home memories are surgically divided.</p>",
+      "_links": { "self": { "href": "https://api.tvmaze.com/shows/44933" } }
+    }
+  },
+  {
+    "score": 0.4,
+    "show": {
+      "id": 7001,
+      "name": "Severance Pay",
+      "genres": ["Comedy"],
+      "status": "Ended",
+      "premiered": "2010-01-01",
+      "network": { "id": 1, "name": "Test Network" },
+      "webChannel": null,
+      "image": null,
+      "summary": null
+    }
+  }
+]

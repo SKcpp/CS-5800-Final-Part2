@@ -1,0 +1,11 @@
+@startuml state-circuit-breaker
+!include style.iuml
+title ShowPulse - circuit breaker states
+[*] --> CLOSED
+CLOSED --> CLOSED : success / failure below threshold
+CLOSED --> OPEN : 3rd consecutive failure
+OPEN --> OPEN : call before 30 s -> fail fast\n(TVmaze not called)
+OPEN --> HALF_OPEN : call after 30 s
+HALF_OPEN --> CLOSED : trial call succeeds
+HALF_OPEN --> OPEN : trial call fails
+@enduml

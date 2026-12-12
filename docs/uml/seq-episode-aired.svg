@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="586px" preserveAspectRatio="none" style="width:1373px;height:586px;" version="1.1" viewBox="0 0 1373 586" width="1373px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="201" x="586.5" y="22.5938">ShowPulse - a new episode airs</text><rect fill="#FFFFFF" height="48.1885" rx="4" ry="4" style="stroke: #000000; stroke-width: 2.0;" width="448.5" x="436.5" y="228.1064"/><rect fill="#FFFFFF" height="108.6475" rx="4" ry="4" style="stroke: #000000; stroke-width: 2.0;" width="486" x="875" y="362.7539"/><rect fill="#FFFFFF" height="60.459" style="stroke: none; stroke-width: 1.0;" width="486" x="875" y="410.9424"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="72" x2="72" y1="79.1885" y2="531.1309"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="200" x2="200" y1="79.1885" y2="531.1309"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="486.5" x2="486.5" y1="79.1885" y2="531.1309"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="804" x2="804" y1="79.1885" y2="531.1309"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="951" x2="951" y1="79.1885" y2="531.1309"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="1291" x2="1291" y1="79.1885" y2="531.1309"/><rect fill="#FFFFFF" height="45.459" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="128" x="8" y="32.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="36" y="52.3232">Scheduler /</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="114" x="15" y="68.0527">POST /admin/scan</text><rect fill="#FFFFFF" height="45.459" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="128" x="8" y="530.1309"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="36" y="549.7246">Scheduler /</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="114" x="15" y="565.4541">POST /admin/scan</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="109" x="146" y="48.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="95" x="153" y="68.0527">catalog-service</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="109" x="146" y="530.1309"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="95" x="153" y="549.7246">catalog-service</text><path d="M451.5,53.459 L521.5,53.459 C526.5,53.459 526.5,66.3237 526.5,66.3237 C526.5,66.3237 526.5,79.1885 521.5,79.1885 L451.5,79.1885 C446.5,79.1885 446.5,66.3237 446.5,66.3237 C446.5,66.3237 446.5,53.459 451.5,53.459 " fill="#FFFFFF" style="stroke: #333333; stroke-width: 2.0;"/><path d="M521.5,53.459 C516.5,53.459 516.5,66.3237 516.5,66.3237 C516.5,79.1885 521.5,79.1885 521.5,79.1885 " fill="none" style="stroke: #333333; stroke-width: 2.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="60" x="451.5" y="71.0527">RabbitMQ</text><path d="M451.5,530.1309 L521.5,530.1309 C526.5,530.1309 526.5,542.9956 526.5,542.9956 C526.5,542.9956 526.5,555.8604 521.5,555.8604 L451.5,555.8604 C446.5,555.8604 446.5,542.9956 446.5,542.9956 C446.5,542.9956 446.5,530.1309 451.5,530.1309 " fill="#FFFFFF" style="stroke: #333333; stroke-width: 2.0;"/><path d="M521.5,530.1309 C516.5,530.1309 516.5,542.9956 516.5,542.9956 C516.5,555.8604 521.5,555.8604 521.5,555.8604 " fill="none" style="stroke: #333333; stroke-width: 2.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="60" x="451.5" y="547.7246">RabbitMQ</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="141" x="734" y="48.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="127" x="741" y="68.0527">subscription-service</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="141" x="734" y="530.1309"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="127" x="741" y="549.7246">subscription-service</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="133" x="885" y="48.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="119" x="892" y="68.0527">notification-service</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="133" x="885" y="530.1309"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="119" x="892" y="549.7246">notification-service</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="119" x="1232" y="48.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="105" x="1239" y="68.0527">Email / Webhook</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="119" x="1232" y="530.1309"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="105" x="1239" y="549.7246">Email / Webhook</text><polygon fill="#333333" points="188.5,106.918,198.5,110.918,188.5,114.918,192.5,110.918" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="72" x2="194.5" y1="110.918" y2="110.918"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="54" x="79" y="105.7822">scanAll()</text><line style="stroke: #333333; stroke-width: 1.0;" x1="200.5" x2="242.5" y1="140.6475" y2="140.6475"/><line style="stroke: #333333; stroke-width: 1.0;" x1="242.5" x2="242.5" y1="140.6475" y2="153.6475"/><line style="stroke: #333333; stroke-width: 1.0;" x1="201.5" x2="242.5" y1="153.6475" y2="153.6475"/><polygon fill="#333333" points="211.5,149.6475,201.5,153.6475,211.5,157.6475,207.5,153.6475" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="272" x="207.5" y="135.5117">episodes(show): aired and not announced?</text><polygon fill="#333333" points="474.5,179.377,484.5,183.377,474.5,187.377,478.5,183.377" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="200.5" x2="480.5" y1="183.377" y2="183.377"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="134" x="207.5" y="178.2412">publish episode.aired</text><polygon fill="#333333" points="792.5,209.1064,802.5,213.1064,792.5,217.1064,796.5,213.1064" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="486.5" x2="798.5" y1="213.1064" y2="213.1064"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="188" x="493.5" y="207.9707">EpisodeAiredHandler.handle()</text><path d="M440.5,228.1064 L509.5,228.1064 L509.5,235.1064 L499.5,245.1064 L436.5,245.1064 L436.5,232.1064 " fill="#EEEEEE" style="stroke: #000000; stroke-width: 1.0;"/><rect fill="none" height="48.1885" rx="4" ry="4" style="stroke: #000000; stroke-width: 2.0;" width="448.5" x="436.5" y="228.1064"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="28" x="451.5" y="241.7002">loop</text><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="98" x="524.5" y="242.7002">[each follower]</text><polygon fill="#333333" points="497.5,264.2949,487.5,268.2949,497.5,272.2949,493.5,268.2949" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="491.5" x2="803.5" y1="268.2949" y2="268.2949"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="294" x="503.5" y="263.1592">publish notification.requested (with user prefs)</text><polygon fill="#333333" points="939.5,301.0244,949.5,305.0244,939.5,309.0244,943.5,305.0244" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="486.5" x2="945.5" y1="305.0244" y2="305.0244"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="242" x="493.5" y="299.8887">NotificationRequestedHandler.handle()</text><line style="stroke: #333333; stroke-width: 1.0;" x1="951.5" x2="993.5" y1="334.7539" y2="334.7539"/><line style="stroke: #333333; stroke-width: 1.0;" x1="993.5" x2="993.5" y1="334.7539" y2="347.7539"/><line style="stroke: #333333; stroke-width: 1.0;" x1="952.5" x2="993.5" y1="347.7539" y2="347.7539"/><polygon fill="#333333" points="962.5,343.7539,952.5,347.7539,962.5,351.7539,958.5,347.7539" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="289" x="958.5" y="329.6182">DuplicateFilter -&gt; QuietHoursFilter -&gt; Decision</text><path d="M879,362.7539 L937,362.7539 L937,369.7539 L927,379.7539 L875,379.7539 L875,366.7539 " fill="#EEEEEE" style="stroke: #000000; stroke-width: 1.0;"/><rect fill="none" height="108.6475" rx="4" ry="4" style="stroke: #000000; stroke-width: 2.0;" width="486" x="875" y="362.7539"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="890" y="376.3477">alt</text><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="65" x="952" y="377.3477">[DELIVER]</text><polygon fill="#333333" points="1279.5,398.9424,1289.5,402.9424,1279.5,406.9424,1283.5,402.9424" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="951.5" x2="1285.5" y1="402.9424" y2="402.9424"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="316" x="958.5" y="397.8066">DeliveryChannelFactory.forType(channel).deliver()</text><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="875" x2="1361" y1="411.9424" y2="411.9424"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="96" x="880" y="424.5361">[INBOX_ONLY]</text><line style="stroke: #333333; stroke-width: 1.0;" x1="951.5" x2="993.5" y1="450.4014" y2="450.4014"/><line style="stroke: #333333; stroke-width: 1.0;" x1="993.5" x2="993.5" y1="450.4014" y2="463.4014"/><line style="stroke: #333333; stroke-width: 1.0;" x1="952.5" x2="993.5" y1="463.4014" y2="463.4014"/><polygon fill="#333333" points="962.5,459.4014,952.5,463.4014,962.5,467.4014,958.5,463.4014" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="85" x="958.5" y="445.2656">status SILENT</text><line style="stroke: #333333; stroke-width: 1.0;" x1="951.5" x2="993.5" y1="500.1309" y2="500.1309"/><line style="stroke: #333333; stroke-width: 1.0;" x1="993.5" x2="993.5" y1="500.1309" y2="513.1309"/><line style="stroke: #333333; stroke-width: 1.0;" x1="952.5" x2="993.5" y1="513.1309" y2="513.1309"/><polygon fill="#333333" points="962.5,509.1309,952.5,513.1309,962.5,517.1309,958.5,513.1309" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="143" x="958.5" y="494.9951">InboxRepository.save()</text><!--MD5=[007dcd79ba11aabfc7d32364468acc3f]
+@startuml seq-episode-aired
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title ShowPulse - a new episode airs
+participant "Scheduler /\nPOST /admin/scan" as Sch
+participant "catalog-service" as C
+queue "RabbitMQ" as MQ
+participant "subscription-service" as S
+participant "notification-service" as N
+participant "Email / Webhook" as W
+
+Sch -> C : scanAll()
+C -> C : episodes(show): aired and not announced?
+C -> MQ : publish episode.aired
+MQ -> S : EpisodeAiredHandler.handle()
+loop each follower
+  S -> MQ : publish notification.requested (with user prefs)
+end
+MQ -> N : NotificationRequestedHandler.handle()
+N -> N : DuplicateFilter -> QuietHoursFilter -> Decision
+alt DELIVER
+  N -> W : DeliveryChannelFactory.forType(channel).deliver()
+else INBOX_ONLY
+  N -> N : status SILENT
+end
+N -> N : InboxRepository.save()
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

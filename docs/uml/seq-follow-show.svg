@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="613px" preserveAspectRatio="none" style="width:965px;height:613px;" version="1.1" viewBox="0 0 965 613" width="965px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="170" x="395.5" y="22.5938">ShowPulse - follow a show</text><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="26" x2="26" y1="111.459" y2="527.2129"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="334.5" x2="334.5" y1="111.459" y2="527.2129"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="509.5" x2="509.5" y1="111.459" y2="527.2129"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="831" x2="831" y1="111.459" y2="527.2129"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="913" x2="913" y1="111.459" y2="527.2129"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="30" x="8" y="108.3232">User</text><ellipse cx="26" cy="42.7295" fill="#FFFFFF" rx="8" ry="8" style="stroke: #333333; stroke-width: 2.0;"/><path d="M26,50.7295 L26,77.7295 M13,58.7295 L39,58.7295 M26,77.7295 L13,92.7295 M26,77.7295 L39,92.7295 " fill="none" style="stroke: #333333; stroke-width: 2.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="30" x="8" y="538.8066">User</text><ellipse cx="26" cy="551.9424" fill="#FFFFFF" rx="8" ry="8" style="stroke: #333333; stroke-width: 2.0;"/><path d="M26,559.9424 L26,586.9424 M13,567.9424 L39,567.9424 M26,586.9424 L13,601.9424 M26,586.9424 L39,601.9424 " fill="none" style="stroke: #333333; stroke-width: 2.0;"/><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="141" x="264.5" y="80.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="127" x="271.5" y="100.3232">subscription-service</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="141" x="264.5" y="526.2129"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="127" x="271.5" y="545.8066">subscription-service</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="109" x="455.5" y="80.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="95" x="462.5" y="100.3232">catalog-service</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="109" x="455.5" y="526.2129"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="95" x="462.5" y="545.8066">catalog-service</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="64" x="799" y="80.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="50" x="806" y="100.3232">TVmaze</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="64" x="799" y="526.2129"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="50" x="806" y="545.8066">TVmaze</text><path d="M878,85.7295 L948,85.7295 C953,85.7295 953,98.5942 953,98.5942 C953,98.5942 953,111.459 948,111.459 L878,111.459 C873,111.459 873,98.5942 873,98.5942 C873,98.5942 873,85.7295 878,85.7295 " fill="#FFFFFF" style="stroke: #333333; stroke-width: 2.0;"/><path d="M948,85.7295 C943,85.7295 943,98.5942 943,98.5942 C943,111.459 948,111.459 948,111.459 " fill="none" style="stroke: #333333; stroke-width: 2.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="60" x="878" y="103.3232">RabbitMQ</text><path d="M878,526.2129 L948,526.2129 C953,526.2129 953,539.0776 953,539.0776 C953,539.0776 953,551.9424 948,551.9424 L878,551.9424 C873,551.9424 873,539.0776 873,539.0776 C873,539.0776 873,526.2129 878,526.2129 " fill="#FFFFFF" style="stroke: #333333; stroke-width: 2.0;"/><path d="M948,526.2129 C943,526.2129 943,539.0776 943,539.0776 C943,551.9424 948,551.9424 948,551.9424 " fill="none" style="stroke: #333333; stroke-width: 2.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="60" x="878" y="543.8066">RabbitMQ</text><polygon fill="#333333" points="323,139.1885,333,143.1885,323,147.1885,327,143.1885" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="26" x2="329" y1="143.1885" y2="143.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="285" x="33" y="138.0527">POST /users/1/subscriptions {showId: 44933}</text><polygon fill="#333333" points="498,168.918,508,172.918,498,176.918,502,172.918" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="335" x2="504" y1="172.918" y2="172.918"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="121" x="342" y="167.7822">GET /shows/44933</text><line style="stroke: #333333; stroke-width: 1.0;" x1="510" x2="552" y1="202.6475" y2="202.6475"/><line style="stroke: #333333; stroke-width: 1.0;" x1="552" x2="552" y1="202.6475" y2="215.6475"/><line style="stroke: #333333; stroke-width: 1.0;" x1="511" x2="552" y1="215.6475" y2="215.6475"/><polygon fill="#333333" points="521,211.6475,511,215.6475,521,219.6475,517,215.6475" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="180" x="517" y="197.5117">CachingShowProvider (miss)</text><polygon fill="#333333" points="819,241.377,829,245.377,819,249.377,823,245.377" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="510" x2="825" y1="245.377" y2="245.377"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="245" x="517" y="240.2412">GET /shows/44933 (via circuit breaker)</text><polygon fill="#333333" points="521,271.1064,511,275.1064,521,279.1064,517,275.1064" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="515" x2="830" y1="275.1064" y2="275.1064"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="89" x="527" y="269.9707">TVmaze JSON</text><polygon fill="#333333" points="346,300.8359,336,304.8359,346,308.8359,342,304.8359" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="340" x2="509" y1="304.8359" y2="304.8359"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="151" x="352" y="299.7002">200 ShowInfo (adapted)</text><line style="stroke: #333333; stroke-width: 1.0;" x1="335" x2="377" y1="334.5654" y2="334.5654"/><line style="stroke: #333333; stroke-width: 1.0;" x1="377" x2="377" y1="334.5654" y2="347.5654"/><line style="stroke: #333333; stroke-width: 1.0;" x1="336" x2="377" y1="347.5654" y2="347.5654"/><polygon fill="#333333" points="346,343.5654,336,347.5654,346,351.5654,342,347.5654" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="113" x="342" y="329.4297">store Subscription</text><polygon fill="#333333" points="901,373.2949,911,377.2949,901,381.2949,905,377.2949" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="335" x2="907" y1="377.2949" y2="377.2949"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="176" x="342" y="372.1592">publish subscription.created</text><polygon fill="#333333" points="37,403.0244,27,407.0244,37,411.0244,33,407.0244" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="31" x2="334" y1="407.0244" y2="407.0244"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="207" x="43" y="401.8887">201 {userId, showId, showName}</text><polygon fill="#333333" points="521,432.7539,511,436.7539,521,440.7539,517,436.7539" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="515" x2="912" y1="436.7539" y2="436.7539"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="239" x="527" y="431.6182">deliver to catalog.subscription-created</text><polygon fill="#333333" points="819,462.4834,829,466.4834,819,470.4834,823,466.4834" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="510" x2="825" y1="466.4834" y2="466.4834"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="183" x="517" y="461.3477">GET /shows/44933/episodes</text><line style="stroke: #333333; stroke-width: 1.0;" x1="510" x2="552" y1="496.2129" y2="496.2129"/><line style="stroke: #333333; stroke-width: 1.0;" x1="552" x2="552" y1="496.2129" y2="509.2129"/><line style="stroke: #333333; stroke-width: 1.0;" x1="511" x2="552" y1="509.2129" y2="509.2129"/><polygon fill="#333333" points="521,505.2129,511,509.2129,521,513.2129,517,509.2129" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="307" x="517" y="491.0771">track: mark already-aired episodes as announced</text><!--MD5=[8db100f380cb235bf8225afb38615e68]
+@startuml seq-follow-show
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title ShowPulse - follow a show
+actor User as U
+participant "subscription-service" as S
+participant "catalog-service" as C
+participant "TVmaze" as T
+queue "RabbitMQ" as MQ
+
+U -> S : POST /users/1/subscriptions {showId: 44933}
+S -> C : GET /shows/44933
+C -> C : CachingShowProvider (miss)
+C -> T : GET /shows/44933 (via circuit breaker)
+T - -> C : TVmaze JSON
+C - -> S : 200 ShowInfo (adapted)
+S -> S : store Subscription
+S -> MQ : publish subscription.created
+S - -> U : 201 {userId, showId, showName}
+MQ -> C : deliver to catalog.subscription-created
+C -> T : GET /shows/44933/episodes
+C -> C : track: mark already-aired episodes as announced
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="419px" preserveAspectRatio="none" style="width:478px;height:419px;" version="1.1" viewBox="0 0 478 419" width="478px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="213" x="138.5" y="12.5938">ShowPulse - circuit breaker states</text><ellipse cx="181" cy="33.7295" fill="#000000" rx="10" ry="10" style="stroke: none; stroke-width: 1.0;"/><rect fill="#FFFFFF" height="50" rx="12.5" ry="12.5" style="stroke: #333333; stroke-width: 1.5;" width="72" x="145" y="104.7295"/><line style="stroke: #333333; stroke-width: 1.5;" x1="145" x2="217" y1="130.459" y2="130.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="52" x="155" y="122.3232">CLOSED</text><rect fill="#FFFFFF" height="50" rx="12.5" ry="12.5" style="stroke: #333333; stroke-width: 1.5;" width="56" x="6" y="231.7295"/><line style="stroke: #333333; stroke-width: 1.5;" x1="6" x2="62" y1="257.459" y2="257.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="36" x="16" y="249.3232">OPEN</text><rect fill="#FFFFFF" height="50" rx="12.5" ry="12.5" style="stroke: #333333; stroke-width: 1.5;" width="96" x="112" y="358.7295"/><line style="stroke: #333333; stroke-width: 1.5;" x1="112" x2="208" y1="384.459" y2="384.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="76" x="122" y="376.3232">HALF_OPEN</text><!--MD5=[df6b4a3f83ed2e41edcfbdf3470a640d]
+link *start to CLOSED--><path d="M181,43.7395 C181,56.4295 181,80.1395 181,99.2995 " fill="none" id="*start-&gt;CLOSED" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="181,104.5695,185,95.5695,181,99.5695,177,95.5695,181,104.5695" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[b222637b702dc998a3927cdfb085e1d4]
+link CLOSED to CLOSED--><path d="M217.17,119.9295 C235.53,118.4995 252,121.7695 252,129.7295 C252,136.9495 238.48,140.3095 222.27,139.8095 " fill="none" id="CLOSED-&gt;CLOSED" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="217.17,139.5295,225.9399,144.0115,222.1626,139.8005,226.3736,136.0232,217.17,139.5295" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="208" x="258" y="134.8232">success / failure below threshold</text><!--MD5=[6c87cb52e0207e1a506f8d49db876b17]
+link CLOSED to OPEN--><path d="M152.66,154.8295 C127.95,175.8395 92.12,206.3095 66.31,228.2595 " fill="none" id="CLOSED-&gt;OPEN" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="62.26,231.6995,71.7077,228.9174,66.0693,228.4608,66.5259,222.8224,62.26,231.6995" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="143" x="118" y="198.3232">3rd consecutive failure</text><!--MD5=[0c1d35f627ef860d450af5a4683fa68b]
+link OPEN to OPEN--><path d="M62.18,245.9695 C79.97,243.2795 97,246.8595 97,256.7295 C97,265.6695 83.02,269.4595 67.15,268.0795 " fill="none" id="OPEN-&gt;OPEN" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="62.18,267.4895,70.6502,272.5151,67.1457,268.0745,71.5862,264.57,62.18,267.4895" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="165" x="103" y="253.8232">call before 30 s -&gt; fail fast</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="124" x="123.5" y="269.5527">(TVmaze not called)</text><!--MD5=[5d3358beb613f818427bff01851d7659]
+link OPEN to HALF_OPEN--><path d="M26.22,282.0195 C23.06,296.7195 21.98,315.1695 31,328.7295 C47.9,354.1295 79.3,367.6095 106.89,374.7395 " fill="none" id="OPEN-&gt;HALF_OPEN" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="111.99,375.9995,104.2162,369.9523,107.1368,374.7969,102.2921,377.7174,111.99,375.9995" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="84" x="32" y="325.3232">call after 30 s</text><!--MD5=[a3665fb065d512c0073e9e1b6c95f9a4]
+link HALF_OPEN to OPEN--><path d="M150.55,358.7095 C143.89,343.9395 133.87,325.2995 121,311.7295 C105.68,295.5795 84.53,282.2995 66.92,272.9595 " fill="none" id="HALF_OPEN-&gt;OPEN" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="62.06,270.4295,68.2136,278.1193,66.5003,272.7282,71.8914,271.0149,62.06,270.4295" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="75" x="135" y="325.3232">trial call fails</text><!--MD5=[f3d5dc4a29080791f21abb83696a9335]
+link HALF_OPEN to CLOSED--><path d="M202.29,358.6595 C228.57,341.0995 260.1,314.6495 275,281.7295 C292.8,242.3995 293.14,221.1695 270,184.7295 C258.84,167.1595 239.71,154.4695 222.04,145.8195 " fill="none" id="HALF_OPEN-&gt;CLOSED" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="217.1,143.4895,223.5243,150.9546,221.6196,145.6281,226.9461,143.7233,217.1,143.4895" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="110" x="288" y="261.8232">trial call succeeds</text><!--MD5=[fbf308d55bf2edbb5af4975c3549e40c]
+@startuml state-circuit-breaker
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title ShowPulse - circuit breaker states
+[*] - -> CLOSED
+CLOSED - -> CLOSED : success / failure below threshold
+CLOSED - -> OPEN : 3rd consecutive failure
+OPEN - -> OPEN : call before 30 s -> fail fast\n(TVmaze not called)
+OPEN - -> HALF_OPEN : call after 30 s
+HALF_OPEN - -> CLOSED : trial call succeeds
+HALF_OPEN - -> OPEN : trial call fails
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

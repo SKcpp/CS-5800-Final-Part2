@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="430px" preserveAspectRatio="none" style="width:865px;height:430px;" version="1.1" viewBox="0 0 865 430" width="865px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="156" x="354" y="12.5938">ShowPulse - deployment</text><!--MD5=[642aa20d5da29af2a3a728262373ef65]
+cluster one machine (docker compose, or plain Java processes)--><polygon fill="#FFFFFF" points="22,174.7295,32,164.7295,704,164.7295,704,408.7295,694,418.7295,22,418.7295,22,174.7295" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="694" x2="703" y1="174.7295" y2="165.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="22" x2="694" y1="174.7295" y2="174.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="694" x2="694" y1="174.7295" y2="418.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="362" x="178" y="190.3232">one machine (docker compose, or plain Java processes)</text><!--MD5=[cbf2a705c8c36a956106bd646f097c75]
+entity r--><polygon fill="#FEFECE" points="259,351.7295,269,341.7295,379,341.7295,379,393.1885,369,403.1885,259,403.1885,259,351.7295" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="369" x2="378" y1="351.7295" y2="342.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="259" x2="369" y1="351.7295" y2="351.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="369" x2="369" y1="351.7295" y2="403.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="54" x="274" y="374.3232">rabbitmq</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="80" x="274" y="390.0527">5672 / 15672</text><!--MD5=[8e9b2d9d80e066cced8e5d90e9bdea61]
+entity c--><polygon fill="#FEFECE" points="433.5,213.7295,443.5,203.7295,568.5,203.7295,568.5,255.1885,558.5,265.1885,433.5,265.1885,433.5,213.7295" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="558.5" x2="567.5" y1="213.7295" y2="204.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="433.5" x2="558.5" y1="213.7295" y2="213.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="558.5" x2="558.5" y1="213.7295" y2="265.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="95" x="448.5" y="236.3232">catalog-service</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="33" x="448.5" y="252.0527">:8081</text><!--MD5=[d8322213e5f4465576b8bf70cd9bce59]
+entity s--><polygon fill="#FEFECE" points="37.5,213.7295,47.5,203.7295,204.5,203.7295,204.5,255.1885,194.5,265.1885,37.5,265.1885,37.5,213.7295" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="194.5" x2="203.5" y1="213.7295" y2="204.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="37.5" x2="194.5" y1="213.7295" y2="213.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="194.5" x2="194.5" y1="213.7295" y2="265.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="127" x="52.5" y="236.3232">subscription-service</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="36" x="52.5" y="252.0527">:8082</text><!--MD5=[6a1fdf58a6ccf033c5989c890f6048c5]
+entity n--><polygon fill="#FEFECE" points="239.5,213.7295,249.5,203.7295,398.5,203.7295,398.5,255.1885,388.5,265.1885,239.5,265.1885,239.5,213.7295" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="388.5" x2="397.5" y1="213.7295" y2="204.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="239.5" x2="388.5" y1="213.7295" y2="213.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="388.5" x2="388.5" y1="213.7295" y2="265.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="119" x="254.5" y="236.3232">notification-service</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="36" x="254.5" y="252.0527">:8083</text><!--MD5=[5b15d04c6eb656314d90c943872e8a65]
+entity w--><polygon fill="#FEFECE" points="604,213.7295,614,203.7295,688,203.7295,688,255.1885,678,265.1885,604,265.1885,604,213.7295" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="678" x2="687" y1="213.7295" y2="204.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="604" x2="678" y1="213.7295" y2="213.7295"/><line style="stroke: #000000; stroke-width: 1.5;" x1="678" x2="678" y1="213.7295" y2="265.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="44" x="619" y="236.3232">web-ui</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="36" x="619" y="252.0527">:8080</text><!--MD5=[4b52362e67c82d91eba5cb75921775cc]
+entity t--><path d="M729.6771,359.2893 C733.0975,354.3824 736.5994,353.6774 740.7817,358.4118 C743.0644,353.5894 746.9828,353.0343 750.2788,357.3599 C753.4312,351.6308 759.5919,350.2074 763.0146,357.0868 C764.9626,351.8475 770.0113,349.9304 773.8846,355.0706 C776.6836,350.1456 779.9769,349.2398 783.7388,354.101 C788.2891,349.9223 792.0793,349.4176 794.9871,355.8432 C798.1815,351.6863 802.8759,350.7456 805.3688,356.5726 C808.997,350.7308 813.738,351.5111 816.4491,357.4361 C819.2896,352.0693 824.8438,351.2912 827.7436,357.3776 C831.2868,351.4869 836.4885,351.7713 839.6129,357.7948 C850.5672,358.3627 852.7799,364.3038 849.5315,373.7184 C853.0493,383.5973 850.3599,389.2784 838.9529,388.4136 C834.8643,393.5683 831.1922,394.5881 827.0688,388.4501 C825.712,393.8325 821.5429,395.0894 817.4017,391.4258 C813.845,398.1628 809.0399,398.1386 805.0539,391.8322 C802.8916,397.0265 799.5843,397.5911 795.9651,393.216 C792.1657,398.2923 788.4028,398.8165 784.6294,393.1886 C781.3924,398.544 775.8144,399.1461 772.3907,393.3943 C769.2033,398.2197 764.2733,398.0591 762.0716,392.4221 C757.5636,397.2501 752.2829,395.5514 750.4539,389.5484 C747.6483,393.8471 743.073,393.9234 740.2886,389.5236 C735.8139,394.7089 732.0197,392.8289 729.3172,387.6479 C720.4372,384.4814 720.7643,377.2078 727.6001,372.2848 C721.9251,366.8131 723.6365,362.8885 729.6771,359.2893 " fill="#F4F4F4" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="96" x="735" y="376.8232">api.tvmaze.com</text><!--MD5=[5d12e840fb55afd9ed7b3559a638e8f7]
+entity b--><ellipse cx="383" cy="33.2295" fill="#FFFFFF" rx="8" ry="8" style="stroke: #333333; stroke-width: 1.5;"/><path d="M383,41.2295 L383,68.2295 M370,49.2295 L396,49.2295 M383,68.2295 L370,83.2295 M383,68.2295 L396,83.2295 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="53" x="356.5" y="98.3232">Browser</text><!--MD5=[d9cf395dd1582eae1c364247d823f605]
+link c to r--><path d="M461.51,264.7395 C431.09,287.4695 389.21,318.7695 358.73,341.5395 " fill="none" id="c-r" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="39" x="421" y="308.3232">AMQP</text><!--MD5=[4d043d80d3cd21274468d961de1cf9ce]
+link s to r--><path d="M163.96,264.7395 C197.06,287.4695 242.62,318.7695 275.78,341.5395 " fill="none" id="s-r" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="39" x="233" y="308.3232">AMQP</text><!--MD5=[be3241b8e594cc7991e5af057c237f8d]
+link n to r--><path d="M319,264.7395 C319,287.3995 319,318.5495 319,341.3095 " fill="none" id="n-r" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="39" x="320" y="308.3232">AMQP</text><!--MD5=[725d2ac580865bec5960fbe07d66b5fe]
+link c to t--><path d="M562.19,264.7395 C613.19,289.3395 684.96,323.9495 732.68,346.9595 " fill="none" id="c-&gt;t" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="737.22,349.1495,730.8434,341.6436,732.7142,346.9821,727.3756,348.8529,737.22,349.1495" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="42" x="659" y="308.3232">HTTPS</text><!--MD5=[b0f58ddff80d86d7a4572648e3518469]
+link b to w--><path d="M409.52,71.3895 C450.5,84.1595 530.29,112.8095 586,156.7295 C600.9,168.4695 614.27,184.6495 624.6,199.0995 " fill="none" id="b-&gt;w" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="627.7,203.5195,625.7976,193.8561,624.825,199.4287,619.2524,198.4561,627.7,203.5195" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="31" x="572" y="145.3232">page</text><!--MD5=[89c5e88c1b3a23b788935d6fc97d11bf]
+link b to c--><path d="M409.48,101.7695 C429.8,130.9495 457.6,170.8895 477.21,199.0595 " fill="none" id="b-&gt;c" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="480.29,203.4795,478.4419,193.8056,477.438,199.3726,471.871,198.3687,480.29,203.4795" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="32" x="443" y="145.3232">REST</text><!--MD5=[adfe3f116ad7dc8bce1dc61bb92c872d]
+link b to s--><path d="M356.46,77.7395 C324.04,95.1495 267.85,126.2895 222,156.7295 C201.72,170.1895 180.11,186.2995 162.1,200.2595 " fill="none" id="b-&gt;s" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="158.08,203.3895,167.6381,201.0142,162.0245,200.3168,162.7219,194.7031,158.08,203.3895" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="32" x="262" y="145.3232">REST</text><!--MD5=[acb12bdee6d854e7a9c1583a69b8271d]
+link b to n--><path d="M368.64,101.7695 C357.66,130.8295 342.66,170.5595 332.03,198.7095 " fill="none" id="b-&gt;n" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="330.23,203.4795,337.1542,196.4755,331.9981,198.8026,329.671,193.6465,330.23,203.4795" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="32" x="357" y="145.3232">REST</text><!--MD5=[eda99bc1cb0134b2a7795719b8d25dbb]
+@startuml deployment
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title ShowPulse - deployment
+node "one machine (docker compose, or plain Java processes)" {
+  node "rabbitmq\n5672 / 15672" as r
+  node "catalog-service\n:8081" as c
+  node "subscription-service\n:8082" as s
+  node "notification-service\n:8083" as n
+  node "web-ui\n:8080" as w
+}
+cloud "api.tvmaze.com" as t
+actor "Browser" as b
+c - - r : AMQP
+s - - r : AMQP
+n - - r : AMQP
+c - -> t : HTTPS
+b - -> w : page
+b - -> c : REST
+b - -> s : REST
+b - -> n : REST
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

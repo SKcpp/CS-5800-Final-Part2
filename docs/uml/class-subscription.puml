@@ -1,0 +1,46 @@
+@startuml class-subscription
+!include style.iuml
+title ShowPulse - subscription-service (our REST API)
+
+class SubscriptionApi {
+  + start(port : int) : RestServer
+}
+class SubscriptionManager {
+  + createUser(r : NewUserRequest) : User
+  + users() : List<User>
+  + user(id : int) : User
+  + subscribe(userId : int, showId : int) : Subscription
+  + subscriptionsOf(userId : int) : List<Subscription>
+  + unsubscribe(userId : int, showId : int)
+}
+interface CatalogClient {
+  + showName(showId : int) : Optional<String>
+}
+class HttpCatalogClient
+class UserRepository {
+  + findAll() : List<User>
+}
+class SubscriptionRepository {
+  + followersOf(showId : int) : List<Subscription>
+}
+abstract class MessageHandler
+class EpisodeAiredHandler
+class User <<record>>
+class NewUserRequest <<record>> {
+  + toUser(id : int) : User
+}
+class Subscription <<record>>
+SubscriptionApi --> SubscriptionManager
+SubscriptionManager --> UserRepository
+SubscriptionManager --> SubscriptionRepository
+SubscriptionManager --> CatalogClient
+SubscriptionManager --> MessageBroker
+CatalogClient <|.. HttpCatalogClient
+MessageHandler <|-- EpisodeAiredHandler
+EpisodeAiredHandler --> SubscriptionRepository
+EpisodeAiredHandler --> UserRepository
+EpisodeAiredHandler --> MessageBroker
+NewUserRequest ..> User : creates
+SubscriptionRepository o--> Subscription
+UserRepository o--> User
+@enduml

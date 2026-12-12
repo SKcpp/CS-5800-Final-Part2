@@ -1,0 +1,22 @@
+@startuml seq-follow-show
+!include style.iuml
+title ShowPulse - follow a show
+actor User as U
+participant "subscription-service" as S
+participant "catalog-service" as C
+participant "TVmaze" as T
+queue "RabbitMQ" as MQ
+
+U -> S : POST /users/1/subscriptions {showId: 44933}
+S -> C : GET /shows/44933
+C -> C : CachingShowProvider (miss)
+C -> T : GET /shows/44933 (via circuit breaker)
+T --> C : TVmaze JSON
+C --> S : 200 ShowInfo (adapted)
+S -> S : store Subscription
+S -> MQ : publish subscription.created
+S --> U : 201 {userId, showId, showName}
+MQ -> C : deliver to catalog.subscription-created
+C -> T : GET /shows/44933/episodes
+C -> C : track: mark already-aired episodes as announced
+@enduml

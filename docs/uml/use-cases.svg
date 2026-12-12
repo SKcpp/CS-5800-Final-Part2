@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="616px" preserveAspectRatio="none" style="width:611px;height:616px;" version="1.1" viewBox="0 0 611 616" width="611px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="146" x="244" y="12.5938">ShowPulse - use cases</text><!--MD5=[5678f98c8dc683182ab6419fe2ec2754]
+cluster ShowPulse--><rect fill="#FFFFFF" height="457" rx="4" ry="4" style="stroke: #000000; stroke-width: 1.5;" width="484" x="116" y="40.2295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="71" x="322.5" y="54.8232">ShowPulse</text><ellipse cx="225.9883" cy="387.3272" fill="#FFFFFF" rx="73.4883" ry="17.0977" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="117" x="167.4883" y="391.6919">UC1 Search shows</text><ellipse cx="226.0435" cy="99.235" fill="#FFFFFF" rx="82.0435" ry="25.0055" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="113" x="169.5435" y="96.0753">UC2 Register with</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="108" x="172.0435" y="111.8048">alert preferences</text><ellipse cx="226.0766" cy="177.2448" fill="#FFFFFF" rx="75.5766" ry="17.5153" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="122" x="165.0766" y="181.6095">UC3 Follow a show</text><ellipse cx="225.9848" cy="249.0265" fill="#FFFFFF" rx="81.9848" ry="18.797" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="137" x="157.4848" y="253.3912">UC4 Unfollow a show</text><ellipse cx="225.9415" cy="460.4178" fill="#FFFFFF" rx="93.9415" ry="21.1883" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="164" x="143.9415" y="464.7825">UC5 Detect new episodes</text><ellipse cx="514.9951" cy="419.4285" fill="#FFFFFF" rx="68.9951" ry="16.199" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="106" x="461.9951" y="423.7933">UC6 Deliver alert</text><ellipse cx="226.111" cy="319.4517" fill="#FFFFFF" rx="66.611" ry="15.7222" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="100" x="176.111" y="323.8164">UC7 Read inbox</text><!--MD5=[5869b2a554be70855a8f96281976edba]
+entity Viewer--><ellipse cx="37.5" cy="219.7295" fill="#FFFFFF" rx="8" ry="8" style="stroke: #333333; stroke-width: 1.5;"/><path d="M37.5,227.7295 L37.5,254.7295 M24.5,235.7295 L50.5,235.7295 M37.5,254.7295 L24.5,269.7295 M37.5,254.7295 L50.5,269.7295 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="44" x="15.5" y="284.8232">Viewer</text><!--MD5=[2571bb1592dc874a255a7701a0171bbf]
+entity Operator--><ellipse cx="37.5" cy="408.7295" fill="#FFFFFF" rx="8" ry="8" style="stroke: #333333; stroke-width: 1.5;"/><path d="M37.5,416.7295 L37.5,443.7295 M24.5,424.7295 L50.5,424.7295 M37.5,443.7295 L24.5,458.7295 M37.5,443.7295 L50.5,458.7295 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="55" x="10" y="473.8232">Operator</text><!--MD5=[e3152162072024c50465e7b26cb20ed6]
+entity Scheduler--><ellipse cx="37.5" cy="521.7295" fill="#FFFFFF" rx="8" ry="8" style="stroke: #333333; stroke-width: 1.5;"/><path d="M37.5,529.7295 L37.5,556.7295 M24.5,537.7295 L50.5,537.7295 M37.5,556.7295 L24.5,571.7295 M37.5,556.7295 L50.5,571.7295 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="63" x="6" y="586.8232">Scheduler</text><!--MD5=[6d2b5ec96e381727e29447e9d421c937]
+entity TV--><ellipse cx="515" cy="537.959" fill="#FFFFFF" rx="8" ry="8" style="stroke: #333333; stroke-width: 1.5;"/><path d="M515,545.959 L515,572.959 M502,553.959 L528,553.959 M515,572.959 L502,587.959 M515,572.959 L528,587.959 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="74" x="478" y="603.0527">TVmaze API</text><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="112" x="459" y="525.3232">«external system»</text><!--MD5=[ec4b4f0919dcaa615dac8b639e18e823]
+link Viewer to UC1--><path d="M56.56,288.4595 C68.38,310.1195 85.75,335.8695 108,352.2295 C123.22,363.4195 142.03,371.0595 160.07,376.2695 " fill="none" id="Viewer-&gt;UC1" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="165.14,377.6695,157.5456,371.3985,160.3238,376.3261,155.3962,379.1043,165.14,377.6695" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[1d1ab1e8b748b67cf0befb7644f52c1c]
+link Viewer to UC2--><path d="M56.08,210.0395 C67.92,187.4995 85.49,160.1895 108,142.2295 C122.07,130.9995 139.35,122.5295 156.27,116.2095 " fill="none" id="Viewer-&gt;UC2" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="161.03,114.4895,151.2068,113.7797,156.3265,116.1856,153.9205,121.3053,161.03,114.4895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[780e35da736e7ed1fbfc5c504ff69cab]
+link Viewer to UC3--><path d="M59.57,236.5995 C73.08,228.8595 91.18,219.1395 108,212.2295 C127.52,204.2095 149.56,197.1295 169.2,191.4795 " fill="none" id="Viewer-&gt;UC3" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="174.14,190.0695,164.3874,188.6959,169.3324,191.4431,166.5852,196.3881,174.14,190.0695" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[0ef7432829d3fa9b8d0bd96edebf0f71]
+link Viewer to UC4--><path d="M59.53,249.2295 C78.98,249.2295 109.24,249.2295 138.58,249.2295 " fill="none" id="Viewer-&gt;UC4" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="143.66,249.2295,134.66,245.2295,138.66,249.2295,134.66,253.2295,143.66,249.2295" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[70cc62644361074727a6a9c16ec45d2e]
+link Viewer to UC7--><path d="M59.59,261.5295 C73.12,269.0695 91.22,278.5195 108,285.2295 C129.27,293.7395 153.49,301.1295 174.35,306.8295 " fill="none" id="Viewer-&gt;UC7" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="179.3,308.1695,171.654,301.9616,174.4729,306.866,169.5684,309.6849,179.3,308.1695" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[c2e9f0e150775f746cd61bc8d647e936]
+link Scheduler to UC5--><path d="M69.3,536.1995 C99.79,521.3195 146.78,498.3995 181.17,481.6195 " fill="none" id="Scheduler-&gt;UC5" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="185.72,479.3995,175.8772,479.7459,181.2252,481.5896,179.3815,486.9376,185.72,479.3995" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[8662f48182914385b15bafe0c2224f6d]
+link Operator to UC5--><path d="M65.22,441.3795 C84.29,443.6295 111.12,446.7995 137.35,449.8895 " fill="none" id="Operator-&gt;UC5" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="142.58,450.5095,134.1098,445.4839,137.6143,449.9245,133.1738,453.429,142.58,450.5095" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[6e6f5549f9d71dd70fb9337039d2315f]
+link UC1 to TV--><path d="M281.05,398.4995 C295.09,403.5495 309.27,410.8095 320,421.2295 C345.76,446.2295 324.44,471.0195 350,496.2295 C378.04,523.8895 419.53,539.6795 453.76,548.5295 " fill="none" id="UC1-&gt;TV" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="458.76,549.7895,451.0031,543.7207,453.9101,548.5734,449.0574,551.4805,458.76,549.7895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[3d32a23214164421e9d225ab2d9b6794]
+link UC3 to TV--><path d="M285.34,188.3695 C298.55,193.5395 311.24,201.1295 320,212.2295 C386.05,295.9195 293.84,359.6095 350,450.2295 C356.64,460.9395 410.03,495.4695 454.12,522.8295 " fill="none" id="UC3-&gt;TV" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="458.62,525.6195,453.0759,517.4793,454.3696,522.9862,448.8627,524.28,458.62,525.6195" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[1d7311184d18d4a1405ce3d8146ff395]
+link UC5 to TV--><path d="M252.18,480.5395 C275.93,498.5395 313.27,523.9695 350,537.2295 C383.09,549.1695 422.04,554.7195 453.68,557.2595 " fill="none" id="UC5-&gt;TV" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="458.7,557.6495,450.0353,552.9672,453.7149,557.2638,449.4183,560.9434,458.7,557.6495" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[3ab3c4f0aa88f122bda36575115a204e]
+link UC5 to UC6--><path d="M305.8,448.9695 C351.41,442.4595 408.04,434.3695 450.72,428.2695 " fill="none" id="UC5-&gt;UC6" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="455.86,427.5395,446.3815,424.864,450.9111,428.2526,447.5225,432.7822,455.86,427.5395" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="64" x="351" y="430.8232">«triggers»</text><!--MD5=[0720f4b4486fafc44b08a38ce993070b]
+@startuml use-cases
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title ShowPulse - use cases
+left to right direction
+actor Viewer
+actor Operator
+actor Scheduler
+rectangle ShowPulse {
+  usecase "UC1 Search shows" as UC1
+  usecase "UC2 Register with\nalert preferences" as UC2
+  usecase "UC3 Follow a show" as UC3
+  usecase "UC4 Unfollow a show" as UC4
+  usecase "UC5 Detect new episodes" as UC5
+  usecase "UC6 Deliver alert" as UC6
+  usecase "UC7 Read inbox" as UC7
+}
+actor "TVmaze API" as TV <<external system>>
+Viewer - -> UC1
+Viewer - -> UC2
+Viewer - -> UC3
+Viewer - -> UC4
+Viewer - -> UC7
+Scheduler - -> UC5
+Operator - -> UC5
+UC1 - -> TV
+UC3 - -> TV
+UC5 - -> TV
+UC5 ..> UC6 : <<triggers>>
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

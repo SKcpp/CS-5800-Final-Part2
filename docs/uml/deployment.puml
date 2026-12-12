@@ -1,0 +1,21 @@
+@startuml deployment
+!include style.iuml
+title ShowPulse - deployment
+node "one machine (docker compose, or plain Java processes)" {
+  node "rabbitmq\n5672 / 15672" as r
+  node "catalog-service\n:8081" as c
+  node "subscription-service\n:8082" as s
+  node "notification-service\n:8083" as n
+  node "web-ui\n:8080" as w
+}
+cloud "api.tvmaze.com" as t
+actor "Browser" as b
+c -- r : AMQP
+s -- r : AMQP
+n -- r : AMQP
+c --> t : HTTPS
+b --> w : page
+b --> c : REST
+b --> s : REST
+b --> n : REST
+@enduml

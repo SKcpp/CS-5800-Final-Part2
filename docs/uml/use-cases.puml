@@ -1,0 +1,29 @@
+@startuml use-cases
+!include style.iuml
+title ShowPulse - use cases
+left to right direction
+actor Viewer
+actor Operator
+actor Scheduler
+rectangle ShowPulse {
+  usecase "UC1 Search shows" as UC1
+  usecase "UC2 Register with\nalert preferences" as UC2
+  usecase "UC3 Follow a show" as UC3
+  usecase "UC4 Unfollow a show" as UC4
+  usecase "UC5 Detect new episodes" as UC5
+  usecase "UC6 Deliver alert" as UC6
+  usecase "UC7 Read inbox" as UC7
+}
+actor "TVmaze API" as TV <<external system>>
+Viewer --> UC1
+Viewer --> UC2
+Viewer --> UC3
+Viewer --> UC4
+Viewer --> UC7
+Scheduler --> UC5
+Operator --> UC5
+UC1 --> TV
+UC3 --> TV
+UC5 --> TV
+UC5 ..> UC6 : <<triggers>>
+@enduml

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="660px" preserveAspectRatio="none" style="width:1332px;height:660px;" version="1.1" viewBox="0 0 1332 660" width="1332px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="399" x="470" y="12.5938">ShowPulse - common: event contracts, messaging, REST server</text><!--MD5=[ac13618b1a974308c1f12eb6c57723dc]
+class Event--><rect fill="#FFFFFF" height="69.459" id="Event" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="148" x="142.5" y="53.2295"/><ellipse cx="195.5" cy="68.2295" fill="#B4A7E5" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M192.5938,64.9014 L192.5938,63.2451 L198.2344,63.2451 L198.2344,64.9014 L196.3438,64.9014 L196.3438,71.0732 L198.2344,71.0732 L198.2344,72.7295 L192.5938,72.7295 L192.5938,71.0732 L194.4844,71.0732 L194.4844,64.9014 L192.5938,64.9014 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="34" x="214.5" y="72.9585">Event</text><line style="stroke: #333333; stroke-width: 1.5;" x1="143.5" x2="289.5" y1="83.2295" y2="83.2295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="113" x="148.5" y="99.8232">+eventId() : String</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="136" x="148.5" y="115.5527">+occurredAt() : String</text><!--MD5=[c5b4691e645815bd339630c9b454440e]
+class SubscriptionCreated--><rect fill="#FFFFFF" height="96.6475" id="SubscriptionCreated" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="157" x="6" y="260.2295"/><ellipse cx="20" cy="280.959" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M21.8594,285.1934 Q21.4219,285.4121 20.9219,285.5215 Q20.4375,285.6465 19.9063,285.6465 Q17.9844,285.6465 16.9688,284.3809 Q15.9688,283.1152 15.9688,280.7246 Q15.9688,278.334 16.9688,277.0684 Q17.9844,275.8027 19.9063,275.8027 Q20.4375,275.8027 20.9375,275.9277 Q21.4375,276.0371 21.8594,276.2715 L21.8594,278.3496 Q21.375,277.9121 20.9219,277.709 Q20.4688,277.4902 19.9844,277.4902 Q18.9688,277.4902 18.4375,278.3184 Q17.9063,279.1309 17.9063,280.7246 Q17.9063,282.334 18.4375,283.1465 Q18.9688,283.959 19.9844,283.959 Q20.4688,283.959 20.9219,283.7559 Q21.375,283.5527 21.8594,283.0996 L21.8594,285.1934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="56" x="68.5" y="277.8232">«record»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="127" x="33" y="293.5527">SubscriptionCreated</text><line style="stroke: #333333; stroke-width: 1.5;" x1="7" x2="162" y1="301.6885" y2="301.6885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="66" x="12" y="318.2822">userId : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="12" y="334.0117">showId : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="118" x="12" y="349.7412">showName : String</text><!--MD5=[f4eb0c1a71bd76f63c763e9e8bbe38d5]
+class EpisodeAired--><rect fill="#FFFFFF" height="183.2949" id="EpisodeAired" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="146" x="192.5" y="465.7295"/><ellipse cx="221.35" cy="486.459" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M223.2094,490.6934 Q222.7719,490.9121 222.2719,491.0215 Q221.7875,491.1465 221.2563,491.1465 Q219.3344,491.1465 218.3188,489.8809 Q217.3188,488.6152 217.3188,486.2246 Q217.3188,483.834 218.3188,482.5684 Q219.3344,481.3027 221.2563,481.3027 Q221.7875,481.3027 222.2875,481.4277 Q222.7875,481.5371 223.2094,481.7715 L223.2094,483.8496 Q222.725,483.4121 222.2719,483.209 Q221.8188,482.9902 221.3344,482.9902 Q220.3188,482.9902 219.7875,483.8184 Q219.2563,484.6309 219.2563,486.2246 Q219.2563,487.834 219.7875,488.6465 Q220.3188,489.459 221.3344,489.459 Q221.8188,489.459 222.2719,489.2559 Q222.725,489.0527 223.2094,488.5996 L223.2094,490.6934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="56" x="251.15" y="483.3232">«record»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="83" x="237.65" y="499.0527">EpisodeAired</text><line style="stroke: #333333; stroke-width: 1.5;" x1="193.5" x2="337.5" y1="507.1885" y2="507.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="198.5" y="523.7822">showId : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="118" x="198.5" y="539.5117">showName : String</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="88" x="198.5" y="555.2412">episodeId : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="198.5" y="570.9707">season : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="75" x="198.5" y="586.7002">number : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="134" x="198.5" y="602.4297">episodeName : String</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="100" x="198.5" y="618.1592">airstamp : String</text><line style="stroke: #333333; stroke-width: 1.5;" x1="193.5" x2="337.5" y1="625.2949" y2="625.2949"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="96" x="198.5" y="641.8887">+label() : String</text><!--MD5=[4b786bf4f91355a0875f0b30bd3c8b16]
+class NotificationRequested--><rect fill="#FFFFFF" height="159.5654" id="NotificationRequested" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="167" x="270" y="228.7295"/><ellipse cx="284" cy="249.459" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M285.8594,253.6934 Q285.4219,253.9121 284.9219,254.0215 Q284.4375,254.1465 283.9063,254.1465 Q281.9844,254.1465 280.9688,252.8809 Q279.9688,251.6152 279.9688,249.2246 Q279.9688,246.834 280.9688,245.5684 Q281.9844,244.3027 283.9063,244.3027 Q284.4375,244.3027 284.9375,244.4277 Q285.4375,244.5371 285.8594,244.7715 L285.8594,246.8496 Q285.375,246.4121 284.9219,246.209 Q284.4688,245.9902 283.9844,245.9902 Q282.9688,245.9902 282.4375,246.8184 Q281.9063,247.6309 281.9063,249.2246 Q281.9063,250.834 282.4375,251.6465 Q282.9688,252.459 283.9844,252.459 Q284.4688,252.459 284.9219,252.2559 Q285.375,252.0527 285.8594,251.5996 L285.8594,253.6934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="56" x="337.5" y="246.3232">«record»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="137" x="297" y="262.0527">NotificationRequested</text><line style="stroke: #333333; stroke-width: 1.5;" x1="271" x2="436" y1="270.1885" y2="270.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="66" x="276" y="286.7822">userId : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="112" x="276" y="302.5117">userName : String</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="144" x="276" y="318.2412">channel : ChannelType</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="80" x="276" y="333.9707">email : String</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="124" x="276" y="349.7002">webhookUrl : String</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="124" x="276" y="365.4297">quietHoursStart : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="120" x="276" y="381.1592">quietHoursEnd : int</text><!--MD5=[08e7926a162563cf53e1b0cf32838fd3]
+class MessageBroker--><rect fill="#FFFFFF" height="96.6475" id="MessageBroker" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="438" x="485.5" y="39.2295"/><ellipse cx="607.5" cy="59.959" fill="#B4A7E5" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M604.5938,56.6309 L604.5938,54.9746 L610.2344,54.9746 L610.2344,56.6309 L608.3438,56.6309 L608.3438,62.8027 L610.2344,62.8027 L610.2344,64.459 L604.5938,64.459 L604.5938,62.8027 L606.4844,62.8027 L606.4844,56.6309 L604.5938,56.6309 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="190" x="624.5" y="56.8232">«Observer: publish/subscribe»</text><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="97" x="671" y="72.5527">MessageBroker</text><line style="stroke: #333333; stroke-width: 1.5;" x1="486.5" x2="922.5" y1="80.6885" y2="80.6885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="243" x="491.5" y="97.2822">+publish(routingKey : String, e : Event)</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="426" x="491.5" y="113.0117">+subscribe(queue : String, routingKey : String, h : MessageHandler)</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="52" x="491.5" y="128.7412">+close()</text><!--MD5=[fdc52ab5bd62cca45985517e1e7bbb4f]
+class RabbitMqBroker--><rect fill="#FFFFFF" height="30" id="RabbitMqBroker" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="130" x="472.5" y="293.7295"/><ellipse cx="486.5" cy="308.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M488.3594,312.9639 Q487.9219,313.1826 487.4219,313.292 Q486.9375,313.417 486.4063,313.417 Q484.4844,313.417 483.4688,312.1514 Q482.4688,310.8857 482.4688,308.4951 Q482.4688,306.1045 483.4688,304.8389 Q484.4844,303.5732 486.4063,303.5732 Q486.9375,303.5732 487.4375,303.6982 Q487.9375,303.8076 488.3594,304.042 L488.3594,306.1201 Q487.875,305.6826 487.4219,305.4795 Q486.9688,305.2607 486.4844,305.2607 Q485.4688,305.2607 484.9375,306.0889 Q484.4063,306.9014 484.4063,308.4951 Q484.4063,310.1045 484.9375,310.917 Q485.4688,311.7295 486.4844,311.7295 Q486.9688,311.7295 487.4219,311.5264 Q487.875,311.3232 488.3594,310.8701 L488.3594,312.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="100" x="499.5" y="313.4585">RabbitMqBroker</text><!--MD5=[de79319ef11bba6259895f3123c439c3]
+class InMemoryBroker--><rect fill="#FFFFFF" height="30" id="InMemoryBroker" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="134" x="637.5" y="293.7295"/><ellipse cx="651.5" cy="308.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M653.3594,312.9639 Q652.9219,313.1826 652.4219,313.292 Q651.9375,313.417 651.4063,313.417 Q649.4844,313.417 648.4688,312.1514 Q647.4688,310.8857 647.4688,308.4951 Q647.4688,306.1045 648.4688,304.8389 Q649.4844,303.5732 651.4063,303.5732 Q651.9375,303.5732 652.4375,303.6982 Q652.9375,303.8076 653.3594,304.042 L653.3594,306.1201 Q652.875,305.6826 652.4219,305.4795 Q651.9688,305.2607 651.4844,305.2607 Q650.4688,305.2607 649.9375,306.0889 Q649.4063,306.9014 649.4063,308.4951 Q649.4063,310.1045 649.9375,310.917 Q650.4688,311.7295 651.4844,311.7295 Q651.9688,311.7295 652.4219,311.5264 Q652.875,311.3232 653.3594,310.8701 L653.3594,312.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="104" x="664.5" y="313.4585">InMemoryBroker</text><!--MD5=[9928274bf42cb24389242caa3f0d41de]
+class MessageHandler--><rect fill="#FFFFFF" height="96.6475" id="MessageHandler" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="195" x="807" y="260.2295"/><ellipse cx="836.3" cy="280.959" fill="#A9DCDF" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M835.7063,277.1934 L834.8313,281.0684 L836.5969,281.0684 L835.7063,277.1934 Z M834.5656,275.4746 L836.8625,275.4746 L839.425,284.959 L837.55,284.959 L836.9563,282.6152 L834.4563,282.6152 L833.8781,284.959 L832.0031,284.959 L834.5656,275.4746 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="123" x="850.7" y="277.8232">«Template Method»</text><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="105" x="859.7" y="293.5527">MessageHandler</text><rect fill="#FFFFFF" height="17.7295" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" width="10" x="995" y="257.2295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="8" x="996" y="270.8232">T</text><line style="stroke: #333333; stroke-width: 1.5;" x1="808" x2="1001" y1="301.6885" y2="301.6885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="183" x="813" y="318.2822">+handle(body : byte[]) {final}</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="93" x="813" y="334.0117">#validate(e : T)</text><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="94" x="813" y="349.7412">#process(e : T)</text><!--MD5=[fea9a6a410b0df79025f09e94defc101]
+class RestServer--><rect fill="#FFFFFF" height="85.1885" id="RestServer" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="182" x="1037.5" y="266.2295"/><ellipse cx="1090.5" cy="281.2295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M1092.3594,285.4639 Q1091.9219,285.6826 1091.4219,285.792 Q1090.9375,285.917 1090.4063,285.917 Q1088.4844,285.917 1087.4688,284.6514 Q1086.4688,283.3857 1086.4688,280.9951 Q1086.4688,278.6045 1087.4688,277.3389 Q1088.4844,276.0732 1090.4063,276.0732 Q1090.9375,276.0732 1091.4375,276.1982 Q1091.9375,276.3076 1092.3594,276.542 L1092.3594,278.6201 Q1091.875,278.1826 1091.4219,277.9795 Q1090.9688,277.7607 1090.4844,277.7607 Q1089.4688,277.7607 1088.9375,278.5889 Q1088.4063,279.4014 1088.4063,280.9951 Q1088.4063,282.6045 1088.9375,283.417 Q1089.4688,284.2295 1090.4844,284.2295 Q1090.9688,284.2295 1091.4219,284.0264 Q1091.875,283.8232 1092.3594,283.3701 L1092.3594,285.4639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="68" x="1109.5" y="285.9585">RestServer</text><line style="stroke: #333333; stroke-width: 1.5;" x1="1038.5" x2="1218.5" y1="296.2295" y2="296.2295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="170" x="1043.5" y="312.8232">+builder(port : int) : Builder</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="71" x="1043.5" y="328.5527">+port() : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="52" x="1043.5" y="344.2822">+close()</text><!--MD5=[a8dc8aefce085dae70bec15e302cfec9]
+class Builder--><rect fill="#FFFFFF" height="128.1064" id="Builder" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="232" x="1012.5" y="23.7295"/><ellipse cx="1066.5" cy="44.459" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M1068.3594,48.6934 Q1067.9219,48.9121 1067.4219,49.0215 Q1066.9375,49.1465 1066.4063,49.1465 Q1064.4844,49.1465 1063.4688,47.8809 Q1062.4688,46.6152 1062.4688,44.2246 Q1062.4688,41.834 1063.4688,40.5684 Q1064.4844,39.3027 1066.4063,39.3027 Q1066.9375,39.3027 1067.4375,39.4277 Q1067.9375,39.5371 1068.3594,39.7715 L1068.3594,41.8496 Q1067.875,41.4121 1067.4219,41.209 Q1066.9688,40.9902 1066.4844,40.9902 Q1065.4688,40.9902 1064.9375,41.8184 Q1064.4063,42.6309 1064.4063,44.2246 Q1064.4063,45.834 1064.9375,46.6465 Q1065.4688,47.459 1066.4844,47.459 Q1066.9688,47.459 1067.4219,47.2559 Q1067.875,47.0527 1068.3594,46.5996 L1068.3594,48.6934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="59" x="1114" y="41.3232">«Builder»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="116" x="1085.5" y="57.0527">RestServer.Builder</text><line style="stroke: #333333; stroke-width: 1.5;" x1="1013.5" x2="1243.5" y1="65.1885" y2="65.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="177" x="1018.5" y="81.7822">+get(path, handler) : Builder</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="184" x="1018.5" y="97.5117">+post(path, handler) : Builder</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="196" x="1018.5" y="113.2412">+delete(path, handler) : Builder</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="220" x="1018.5" y="128.9707">+resource(path, file, type) : Builder</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="126" x="1018.5" y="144.7002">+start() : RestServer</text><!--MD5=[0851f84a889f989e7bb0bebc385d0f09]
+class Request--><rect fill="#FFFFFF" height="30" id="Request" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="81" x="966" y="542.2295"/><ellipse cx="980" cy="557.2295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M981.8594,561.4639 Q981.4219,561.6826 980.9219,561.792 Q980.4375,561.917 979.9063,561.917 Q977.9844,561.917 976.9688,560.6514 Q975.9688,559.3857 975.9688,556.9951 Q975.9688,554.6045 976.9688,553.3389 Q977.9844,552.0732 979.9063,552.0732 Q980.4375,552.0732 980.9375,552.1982 Q981.4375,552.3076 981.8594,552.542 L981.8594,554.6201 Q981.375,554.1826 980.9219,553.9795 Q980.4688,553.7607 979.9844,553.7607 Q978.9688,553.7607 978.4375,554.5889 Q977.9063,555.4014 977.9063,556.9951 Q977.9063,558.6045 978.4375,559.417 Q978.9688,560.2295 979.9844,560.2295 Q980.4688,560.2295 980.9219,560.0264 Q981.375,559.8232 981.8594,559.3701 L981.8594,561.4639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="993" y="561.9585">Request</text><!--MD5=[62ba8ad8b61caf20139235a169a8c31d]
+class Response--><rect fill="#FFFFFF" height="30" id="Response" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="92" x="1082.5" y="542.2295"/><ellipse cx="1096.5" cy="557.2295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M1098.3594,561.4639 Q1097.9219,561.6826 1097.4219,561.792 Q1096.9375,561.917 1096.4063,561.917 Q1094.4844,561.917 1093.4688,560.6514 Q1092.4688,559.3857 1092.4688,556.9951 Q1092.4688,554.6045 1093.4688,553.3389 Q1094.4844,552.0732 1096.4063,552.0732 Q1096.9375,552.0732 1097.4375,552.1982 Q1097.9375,552.3076 1098.3594,552.542 L1098.3594,554.6201 Q1097.875,554.1826 1097.4219,553.9795 Q1096.9688,553.7607 1096.4844,553.7607 Q1095.4688,553.7607 1094.9375,554.5889 Q1094.4063,555.4014 1094.4063,556.9951 Q1094.4063,558.6045 1094.9375,559.417 Q1095.4688,560.2295 1096.4844,560.2295 Q1096.9688,560.2295 1097.4219,560.0264 Q1097.875,559.8232 1098.3594,559.3701 L1098.3594,561.4639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="62" x="1109.5" y="561.9585">Response</text><!--MD5=[28ead88dba68cff1b702dc264f816728]
+class ApiException--><rect fill="#FFFFFF" height="30" id="ApiException" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="111" x="1210" y="542.2295"/><ellipse cx="1224" cy="557.2295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M1225.8594,561.4639 Q1225.4219,561.6826 1224.9219,561.792 Q1224.4375,561.917 1223.9063,561.917 Q1221.9844,561.917 1220.9688,560.6514 Q1219.9688,559.3857 1219.9688,556.9951 Q1219.9688,554.6045 1220.9688,553.3389 Q1221.9844,552.0732 1223.9063,552.0732 Q1224.4375,552.0732 1224.9375,552.1982 Q1225.4375,552.3076 1225.8594,552.542 L1225.8594,554.6201 Q1225.375,554.1826 1224.9219,553.9795 Q1224.4688,553.7607 1223.9844,553.7607 Q1222.9688,553.7607 1222.4375,554.5889 Q1221.9063,555.4014 1221.9063,556.9951 Q1221.9063,558.6045 1222.4375,559.417 Q1222.9688,560.2295 1223.9844,560.2295 Q1224.4688,560.2295 1224.9219,560.0264 Q1225.375,559.8232 1225.8594,559.3701 L1225.8594,561.4639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="81" x="1237" y="561.9585">ApiException</text><!--MD5=[ca86a2ecc91510385720896c1ef1eb92]
+reverse link Event to SubscriptionCreated--><path d="M185.76,139.7195 C163.86,176.0695 134.62,224.5795 113.19,260.1295 " fill="none" id="Event&lt;-SubscriptionCreated" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="179.84,135.9795,196.16,122.4695,191.84,143.2095,179.84,135.9795" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[8559eeef46a9abfdcd7484b3d9a17695]
+reverse link Event to EpisodeAired--><path d="M222.13,142.4295 C230.39,221.2895 245.92,369.4295 255.98,465.4095 " fill="none" id="Event&lt;-EpisodeAired" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="215.15,142.9695,220.02,122.3495,229.07,141.5095,215.15,142.9695" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[d5fc717279f07392d30bfcdba9407ce1]
+reverse link Event to NotificationRequested--><path d="M248.32,139.5995 C264.84,165.9995 285.39,198.8495 303.93,228.4895 " fill="none" id="Event&lt;-NotificationRequested" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="242.28,143.1395,237.61,122.4695,254.15,135.7095,242.28,143.1395" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[5f93ef446cba847c30af307cf64fcbd4]
+reverse link NotificationRequested to EpisodeAired--><path d="M320.92,400.9995 C313.38,422.1095 305.36,444.5695 297.83,465.6595 " fill="none" id="NotificationRequested&lt;-EpisodeAired" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="325.29,388.7395,319.5053,393.045,321.2548,400.0407,327.0395,395.7352,325.29,388.7395" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="50" x="313.5" y="432.3232">episode</text><!--MD5=[4834a3f0baed39148335bf2e53721246]
+reverse link MessageBroker to RabbitMqBroker--><path d="M656.08,152.2295 C618.69,201.2695 569.82,265.3395 548.38,293.4595 " fill="none" id="MessageBroker&lt;-RabbitMqBroker" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="650.57,147.9095,668.26,136.2495,661.7,156.3995,650.57,147.9095" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[3fba01e1057a3339229575d5ce99cbba]
+reverse link MessageBroker to InMemoryBroker--><path d="M704.5,156.4195 C704.5,204.8595 704.5,266.1395 704.5,293.4595 " fill="none" id="MessageBroker&lt;-InMemoryBroker" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="697.5,156.2495,704.5,136.2495,711.5,156.2495,697.5,156.2495" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[efa1616fe1eb0effdb48db0cdd6277fb]
+link MessageBroker to MessageHandler--><path d="M747.9,136.2495 C780.15,171.5695 824.13,219.7195 857.26,256.0095 " fill="none" id="MessageBroker-&gt;MessageHandler" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="860.84,259.9295,857.7169,250.5889,857.4653,256.2402,851.814,255.9885,860.84,259.9295" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="65" x="805.5" y="195.3232">delivers to</text><!--MD5=[6df5e3df7ebd8e43f0f4057e4e67f154]
+link Builder to RestServer--><path d="M1128.5,151.7795 C1128.5,186.6795 1128.5,229.3195 1128.5,261.1795 " fill="none" id="Builder-&gt;RestServer" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="1128.5,266.1995,1132.5,257.1995,1128.5,261.1995,1124.5,257.1995,1128.5,266.1995" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="46" x="1129.5" y="195.3232">creates</text><!--MD5=[e3f4c1c5cde49b14d6fa6da3d5b4b15f]
+link RestServer to Request--><path d="M1107.94,351.2695 C1081.12,405.4595 1035.32,497.9995 1015.78,537.4895 " fill="none" id="RestServer-&gt;Request" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="1013.53,542.0295,1021.1246,535.7588,1015.7603,537.5545,1013.9646,532.1902,1013.53,542.0295" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[5ceb9ecd0ef885aea15c1a0188bf85cd]
+link RestServer to Response--><path d="M1128.5,351.2695 C1128.5,405.2395 1128.5,497.2495 1128.5,536.9995 " fill="none" id="RestServer-&gt;Response" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="1128.5,542.0295,1132.5,533.0295,1128.5,537.0295,1124.5,533.0295,1128.5,542.0295" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[a80580123fb5b1e785c3d6083e5202a6]
+link RestServer to ApiException--><path d="M1151.59,351.2695 C1181.7,405.4595 1233.14,497.9995 1255.08,537.4895 " fill="none" id="RestServer-&gt;ApiException" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="1257.61,542.0295,1256.7358,532.2195,1255.1818,537.6587,1249.7426,536.1046,1257.61,542.0295" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[3f11ac2103f14122179c824dae64cf80]
+@startuml class-common
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title ShowPulse - common: event contracts, messaging, REST server
+
+interface Event {
+  + eventId() : String
+  + occurredAt() : String
+}
+class SubscriptionCreated <<record>> {
+  userId : int
+  showId : int
+  showName : String
+}
+class EpisodeAired <<record>> {
+  showId : int
+  showName : String
+  episodeId : int
+  season : int
+  number : int
+  episodeName : String
+  airstamp : String
+  + label() : String
+}
+class NotificationRequested <<record>> {
+  userId : int
+  userName : String
+  channel : ChannelType
+  email : String
+  webhookUrl : String
+  quietHoursStart : int
+  quietHoursEnd : int
+}
+Event <|.. SubscriptionCreated
+Event <|.. EpisodeAired
+Event <|.. NotificationRequested
+NotificationRequested *- - EpisodeAired : episode
+
+interface MessageBroker <<Observer: publish/subscribe>> {
+  + publish(routingKey : String, e : Event)
+  + subscribe(queue : String, routingKey : String, h : MessageHandler)
+  + close()
+}
+class RabbitMqBroker
+class InMemoryBroker
+MessageBroker <|.. RabbitMqBroker
+MessageBroker <|.. InMemoryBroker
+
+abstract class "MessageHandler<T>" as MessageHandler <<Template Method>> {
+  + handle(body : byte[]) {final}
+  # validate(e : T)
+  # {abstract} process(e : T)
+}
+MessageBroker ..> MessageHandler : delivers to
+
+class RestServer {
+  + {static} builder(port : int) : Builder
+  + port() : int
+  + close()
+}
+class "RestServer.Builder" as Builder <<Builder>> {
+  + get(path, handler) : Builder
+  + post(path, handler) : Builder
+  + delete(path, handler) : Builder
+  + resource(path, file, type) : Builder
+  + start() : RestServer
+}
+Builder ..> RestServer : creates
+RestServer ..> Request
+RestServer ..> Response
+RestServer ..> ApiException
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

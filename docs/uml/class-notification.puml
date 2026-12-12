@@ -1,0 +1,49 @@
+@startuml class-notification
+!include style.iuml
+title ShowPulse - notification-service: Chain of Responsibility, Strategy, Factory
+
+abstract class MessageHandler
+class NotificationRequestedHandler {
+  # validate(r : NotificationRequested)
+  # process(r : NotificationRequested)
+}
+MessageHandler <|-- NotificationRequestedHandler
+
+abstract class NotificationFilter <<Chain of Responsibility>> {
+  - next : NotificationFilter
+  + {static} chain(first, rest...) : NotificationFilter
+  + apply(r : NotificationRequested) : Decision {final}
+  # {abstract} check(r : NotificationRequested) : Decision
+}
+class DuplicateFilter
+class QuietHoursFilter
+NotificationFilter <|-- DuplicateFilter
+NotificationFilter <|-- QuietHoursFilter
+NotificationFilter o--> NotificationFilter : next
+
+interface DeliveryChannel <<Strategy>> {
+  + type() : ChannelType
+  + deliver(r : NotificationRequested, message : String) : boolean
+}
+class InAppChannel
+class EmailChannel
+class WebhookChannel
+DeliveryChannel <|.. InAppChannel
+DeliveryChannel <|.. EmailChannel
+DeliveryChannel <|.. WebhookChannel
+class DeliveryChannelFactory <<Factory>> {
+  + forType(t : ChannelType) : DeliveryChannel
+  + {static} standard(g : EmailGateway) : DeliveryChannelFactory
+}
+DeliveryChannelFactory o--> DeliveryChannel
+interface EmailGateway
+class SimulatedEmailGateway
+EmailChannel --> EmailGateway
+EmailGateway <|.. SimulatedEmailGateway
+
+class InboxRepository
+NotificationRequestedHandler --> NotificationFilter
+NotificationRequestedHandler --> DeliveryChannelFactory
+NotificationRequestedHandler --> InboxRepository
+DuplicateFilter --> InboxRepository
+@enduml

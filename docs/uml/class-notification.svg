@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="790px" preserveAspectRatio="none" style="width:901px;height:790px;" version="1.1" viewBox="0 0 901 790" width="901px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="465" x="221.5" y="12.5938">ShowPulse - notification-service: Chain of Responsibility, Strategy, Factory</text><!--MD5=[9928274bf42cb24389242caa3f0d41de]
+class MessageHandler--><rect fill="#FFFFFF" height="30" id="MessageHandler" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="135" x="153.85" y="23.7295"/><ellipse cx="167.85" cy="38.7295" fill="#A9DCDF" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M167.2563,34.9639 L166.3813,38.8389 L168.1469,38.8389 L167.2563,34.9639 Z M166.1156,33.2451 L168.4125,33.2451 L170.975,42.7295 L169.1,42.7295 L168.5063,40.3857 L166.0063,40.3857 L165.4281,42.7295 L163.5531,42.7295 L166.1156,33.2451 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="105" x="180.85" y="43.4585">MessageHandler</text><!--MD5=[7faf2ad5ddf33b30a0b04a99954e39ea]
+class NotificationRequestedHandler--><rect fill="#FFFFFF" height="69.459" id="NotificationRequestedHandler" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="234" x="104.35" y="114.7295"/><ellipse cx="126.45" cy="129.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M128.3094,133.9639 Q127.8719,134.1826 127.3719,134.292 Q126.8875,134.417 126.3562,134.417 Q124.4344,134.417 123.4187,133.1514 Q122.4187,131.8857 122.4187,129.4951 Q122.4187,127.1045 123.4187,125.8389 Q124.4344,124.5732 126.3562,124.5732 Q126.8875,124.5732 127.3875,124.6982 Q127.8875,124.8076 128.3094,125.042 L128.3094,127.1201 Q127.825,126.6826 127.3719,126.4795 Q126.9187,126.2607 126.4344,126.2607 Q125.4187,126.2607 124.8875,127.0889 Q124.3562,127.9014 124.3562,129.4951 Q124.3562,131.1045 124.8875,131.917 Q125.4187,132.7295 126.4344,132.7295 Q126.9187,132.7295 127.3719,132.5264 Q127.825,132.3232 128.3094,131.8701 L128.3094,133.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="186" x="141.25" y="134.4585">NotificationRequestedHandler</text><line style="stroke: #333333; stroke-width: 1.5;" x1="105.35" x2="337.35" y1="144.7295" y2="144.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="219" x="110.35" y="161.3232">#validate(r : NotificationRequested)</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="222" x="110.35" y="177.0527">#process(r : NotificationRequested)</text><!--MD5=[664e707986618250505bdef6701170c1]
+class NotificationFilter--><rect fill="#FFFFFF" height="120.377" id="NotificationFilter" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="325" x="58.85" y="244.7295"/><ellipse cx="140.85" cy="265.459" fill="#A9DCDF" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M140.2563,261.6934 L139.3813,265.5684 L141.1469,265.5684 L140.2563,261.6934 Z M139.1156,259.9746 L141.4125,259.9746 L143.975,269.459 L142.1,269.459 L141.5063,267.1152 L139.0063,267.1152 L138.4281,269.459 L136.5531,269.459 L139.1156,259.9746 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="157" x="157.85" y="262.3232">«Chain of Responsibility»</text><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="101" x="185.85" y="278.0527">NotificationFilter</text><line style="stroke: #333333; stroke-width: 1.5;" x1="59.85" x2="382.85" y1="286.1885" y2="286.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="146" x="64.85" y="302.7822">-next : NotificationFilter</text><line style="stroke: #333333; stroke-width: 1.5;" x1="59.85" x2="382.85" y1="309.918" y2="309.918"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="233" x="64.85" y="326.5117">+chain(first, rest...) : NotificationFilter</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="313" x="64.85" y="342.2412">+apply(r : NotificationRequested) : Decision {final}</text><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="270" x="64.85" y="357.9707">#check(r : NotificationRequested) : Decision</text><!--MD5=[ca6d6c51ebb62f1f70bbe4ea72e764d2]
+class DuplicateFilter--><rect fill="#FFFFFF" height="30" id="DuplicateFilter" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="118" x="226.35" y="451.2295"/><ellipse cx="240.35" cy="466.2295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M242.2094,470.4639 Q241.7719,470.6826 241.2719,470.792 Q240.7875,470.917 240.2563,470.917 Q238.3344,470.917 237.3188,469.6514 Q236.3188,468.3857 236.3188,465.9951 Q236.3188,463.6045 237.3188,462.3389 Q238.3344,461.0732 240.2563,461.0732 Q240.7875,461.0732 241.2875,461.1982 Q241.7875,461.3076 242.2094,461.542 L242.2094,463.6201 Q241.725,463.1826 241.2719,462.9795 Q240.8188,462.7607 240.3344,462.7607 Q239.3188,462.7607 238.7875,463.5889 Q238.2563,464.4014 238.2563,465.9951 Q238.2563,467.6045 238.7875,468.417 Q239.3188,469.2295 240.3344,469.2295 Q240.8188,469.2295 241.2719,469.0264 Q241.725,468.8232 242.2094,468.3701 L242.2094,470.4639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="88" x="253.35" y="470.9585">DuplicateFilter</text><!--MD5=[fef077035ed025a1c67f27b2430d45b9]
+class QuietHoursFilter--><rect fill="#FFFFFF" height="30" id="QuietHoursFilter" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="132" x="59.35" y="451.2295"/><ellipse cx="73.35" cy="466.2295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M75.2094,470.4639 Q74.7719,470.6826 74.2719,470.792 Q73.7875,470.917 73.2563,470.917 Q71.3344,470.917 70.3188,469.6514 Q69.3188,468.3857 69.3188,465.9951 Q69.3188,463.6045 70.3188,462.3389 Q71.3344,461.0732 73.2563,461.0732 Q73.7875,461.0732 74.2875,461.1982 Q74.7875,461.3076 75.2094,461.542 L75.2094,463.6201 Q74.725,463.1826 74.2719,462.9795 Q73.8188,462.7607 73.3344,462.7607 Q72.3188,462.7607 71.7875,463.5889 Q71.2563,464.4014 71.2563,465.9951 Q71.2563,467.6045 71.7875,468.417 Q72.3188,469.2295 73.3344,469.2295 Q73.8188,469.2295 74.2719,469.0264 Q74.725,468.8232 75.2094,468.3701 L75.2094,470.4639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="102" x="86.35" y="470.9585">QuietHoursFilter</text><!--MD5=[f96871488ce87d35b2b09e75382bc7cf]
+class DeliveryChannel--><rect fill="#FFFFFF" height="80.918" id="DeliveryChannel" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="401" x="450.85" y="425.7295"/><ellipse cx="597.85" cy="446.459" fill="#B4A7E5" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M594.9438,443.1309 L594.9438,441.4746 L600.5844,441.4746 L600.5844,443.1309 L598.6938,443.1309 L598.6938,449.3027 L600.5844,449.3027 L600.5844,450.959 L594.9438,450.959 L594.9438,449.3027 L596.8344,449.3027 L596.8344,443.1309 L594.9438,443.1309 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="67" x="632.85" y="443.3232">«Strategy»</text><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="99" x="616.85" y="459.0527">DeliveryChannel</text><line style="stroke: #333333; stroke-width: 1.5;" x1="451.85" x2="850.85" y1="467.1885" y2="467.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="141" x="456.85" y="483.7822">+type() : ChannelType</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="389" x="456.85" y="499.5117">+deliver(r : NotificationRequested, message : String) : boolean</text><!--MD5=[d4a19a831ada11a353922533cddb3c81]
+class InAppChannel--><rect fill="#FFFFFF" height="30" id="InAppChannel" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="118" x="592.35" y="567.7295"/><ellipse cx="606.35" cy="582.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M608.2094,586.9639 Q607.7719,587.1826 607.2719,587.292 Q606.7875,587.417 606.2563,587.417 Q604.3344,587.417 603.3188,586.1514 Q602.3188,584.8857 602.3188,582.4951 Q602.3188,580.1045 603.3188,578.8389 Q604.3344,577.5732 606.2563,577.5732 Q606.7875,577.5732 607.2875,577.6982 Q607.7875,577.8076 608.2094,578.042 L608.2094,580.1201 Q607.725,579.6826 607.2719,579.4795 Q606.8188,579.2607 606.3344,579.2607 Q605.3188,579.2607 604.7875,580.0889 Q604.2563,580.9014 604.2563,582.4951 Q604.2563,584.1045 604.7875,584.917 Q605.3188,585.7295 606.3344,585.7295 Q606.8188,585.7295 607.2719,585.5264 Q607.725,585.3232 608.2094,584.8701 L608.2094,586.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="88" x="619.35" y="587.4585">InAppChannel</text><!--MD5=[023ceaea801a1b6d82b6bcf0e60269cb]
+class EmailChannel--><rect fill="#FFFFFF" height="30" id="EmailChannel" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="114" x="745.35" y="567.7295"/><ellipse cx="759.35" cy="582.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M761.2094,586.9639 Q760.7719,587.1826 760.2719,587.292 Q759.7875,587.417 759.2563,587.417 Q757.3344,587.417 756.3188,586.1514 Q755.3188,584.8857 755.3188,582.4951 Q755.3188,580.1045 756.3188,578.8389 Q757.3344,577.5732 759.2563,577.5732 Q759.7875,577.5732 760.2875,577.6982 Q760.7875,577.8076 761.2094,578.042 L761.2094,580.1201 Q760.725,579.6826 760.2719,579.4795 Q759.8188,579.2607 759.3344,579.2607 Q758.3188,579.2607 757.7875,580.0889 Q757.2563,580.9014 757.2563,582.4951 Q757.2563,584.1045 757.7875,584.917 Q758.3188,585.7295 759.3344,585.7295 Q759.8188,585.7295 760.2719,585.5264 Q760.725,585.3232 761.2094,584.8701 L761.2094,586.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="84" x="772.35" y="587.4585">EmailChannel</text><!--MD5=[ed90b4094fc13785ea0e80d4fb40902e]
+class WebhookChannel--><rect fill="#FFFFFF" height="30" id="WebhookChannel" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="142" x="415.35" y="567.7295"/><ellipse cx="429.35" cy="582.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M431.2094,586.9639 Q430.7719,587.1826 430.2719,587.292 Q429.7875,587.417 429.2563,587.417 Q427.3344,587.417 426.3188,586.1514 Q425.3188,584.8857 425.3188,582.4951 Q425.3188,580.1045 426.3188,578.8389 Q427.3344,577.5732 429.2563,577.5732 Q429.7875,577.5732 430.2875,577.6982 Q430.7875,577.8076 431.2094,578.042 L431.2094,580.1201 Q430.725,579.6826 430.2719,579.4795 Q429.8188,579.2607 429.3344,579.2607 Q428.3188,579.2607 427.7875,580.0889 Q427.2563,580.9014 427.2563,582.4951 Q427.2563,584.1045 427.7875,584.917 Q428.3188,585.7295 429.3344,585.7295 Q429.8188,585.7295 430.2719,585.5264 Q430.725,585.3232 431.2094,584.8701 L431.2094,586.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="112" x="442.35" y="587.4585">WebhookChannel</text><!--MD5=[0f448417b66e8ec129bf6576795ca0ca]
+class DeliveryChannelFactory--><rect fill="#FFFFFF" height="80.918" id="DeliveryChannelFactory" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="351" x="475.85" y="264.2295"/><ellipse cx="573.35" cy="284.959" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M575.2094,289.1934 Q574.7719,289.4121 574.2719,289.5215 Q573.7875,289.6465 573.2563,289.6465 Q571.3344,289.6465 570.3188,288.3809 Q569.3188,287.1152 569.3188,284.7246 Q569.3188,282.334 570.3188,281.0684 Q571.3344,279.8027 573.2563,279.8027 Q573.7875,279.8027 574.2875,279.9277 Q574.7875,280.0371 575.2094,280.2715 L575.2094,282.3496 Q574.725,281.9121 574.2719,281.709 Q573.8188,281.4902 573.3344,281.4902 Q572.3188,281.4902 571.7875,282.3184 Q571.2563,283.1309 571.2563,284.7246 Q571.2563,286.334 571.7875,287.1465 Q572.3188,287.959 573.3344,287.959 Q573.8188,287.959 574.2719,287.7559 Q574.725,287.5527 575.2094,287.0996 L575.2094,289.1934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="63" x="634.85" y="281.8232">«Factory»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="148" x="592.35" y="297.5527">DeliveryChannelFactory</text><line style="stroke: #333333; stroke-width: 1.5;" x1="476.85" x2="825.85" y1="305.6885" y2="305.6885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="281" x="481.85" y="322.2822">+forType(t : ChannelType) : DeliveryChannel</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="339" x="481.85" y="338.0117">+standard(g : EmailGateway) : DeliveryChannelFactory</text><!--MD5=[8ff4684241cf2849564db85839d96cbf]
+class EmailGateway--><rect fill="#FFFFFF" height="30" id="EmailGateway" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="118" x="743.35" y="658.7295"/><ellipse cx="757.35" cy="673.7295" fill="#B4A7E5" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M754.4438,670.4014 L754.4438,668.7451 L760.0844,668.7451 L760.0844,670.4014 L758.1938,670.4014 L758.1938,676.5732 L760.0844,676.5732 L760.0844,678.2295 L754.4438,678.2295 L754.4438,676.5732 L756.3344,676.5732 L756.3344,670.4014 L754.4438,670.4014 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="88" x="770.35" y="678.4585">EmailGateway</text><!--MD5=[07c4dde85977c266862165539f1b0238]
+class SimulatedEmailGateway--><rect fill="#FFFFFF" height="30" id="SimulatedEmailGateway" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="176" x="714.35" y="749.7295"/><ellipse cx="728.35" cy="764.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M730.2094,768.9639 Q729.7719,769.1826 729.2719,769.292 Q728.7875,769.417 728.2563,769.417 Q726.3344,769.417 725.3188,768.1514 Q724.3188,766.8857 724.3188,764.4951 Q724.3188,762.1045 725.3188,760.8389 Q726.3344,759.5732 728.2563,759.5732 Q728.7875,759.5732 729.2875,759.6982 Q729.7875,759.8076 730.2094,760.042 L730.2094,762.1201 Q729.725,761.6826 729.2719,761.4795 Q728.8188,761.2607 728.3344,761.2607 Q727.3188,761.2607 726.7875,762.0889 Q726.2563,762.9014 726.2563,764.4951 Q726.2563,766.1045 726.7875,766.917 Q727.3188,767.7295 728.3344,767.7295 Q728.8188,767.7295 729.2719,767.5264 Q729.725,767.3232 730.2094,766.8701 L730.2094,768.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="146" x="741.35" y="769.4585">SimulatedEmailGateway</text><!--MD5=[3b6c514cd3a9e868d53479241208ed14]
+class InboxRepository--><rect fill="#FFFFFF" height="30" id="InboxRepository" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="130" x="21.35" y="567.7295"/><ellipse cx="35.35" cy="582.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M37.2094,586.9639 Q36.7719,587.1826 36.2719,587.292 Q35.7875,587.417 35.2563,587.417 Q33.3344,587.417 32.3188,586.1514 Q31.3188,584.8857 31.3188,582.4951 Q31.3188,580.1045 32.3188,578.8389 Q33.3344,577.5732 35.2563,577.5732 Q35.7875,577.5732 36.2875,577.6982 Q36.7875,577.8076 37.2094,578.042 L37.2094,580.1201 Q36.725,579.6826 36.2719,579.4795 Q35.8188,579.2607 35.3344,579.2607 Q34.3188,579.2607 33.7875,580.0889 Q33.2563,580.9014 33.2563,582.4951 Q33.2563,584.1045 33.7875,584.917 Q34.3188,585.7295 35.3344,585.7295 Q35.8188,585.7295 36.2719,585.5264 Q36.725,585.3232 37.2094,584.8701 L37.2094,586.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="100" x="48.35" y="587.4585">InboxRepository</text><!--MD5=[faf2a0942c43a8c8e2456b238978efd7]
+reverse link MessageHandler to NotificationRequestedHandler--><path d="M221.35,73.9195 C221.35,86.8395 221.35,101.5295 221.35,114.4195 " fill="none" id="MessageHandler&lt;-NotificationRequestedHandler" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="none" points="214.35,73.9095,221.35,53.9095,228.35,73.9095,214.35,73.9095" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[98b8a601f479590b360d4bf971bae387]
+reverse link NotificationFilter to DuplicateFilter--><path d="M252.66,383.7395 C263.03,409.5895 273.5,435.6795 279.7,451.1495 " fill="none" id="NotificationFilter&lt;-DuplicateFilter" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="none" points="246.14,386.2895,245.18,365.1195,259.13,381.0795,246.14,386.2895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[369c3936b7fa456f1b61875d00771662]
+reverse link NotificationFilter to QuietHoursFilter--><path d="M175.08,382.6095 C159.3,408.8295 143.27,435.4495 133.83,451.1495 " fill="none" id="NotificationFilter&lt;-QuietHoursFilter" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="none" points="169.29,378.6495,185.61,365.1195,181.29,385.8695,169.29,378.6495" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[9f64cc090bb2e5599373c7c603a6cc10]
+link NotificationFilter to NotificationFilter--><path d="M395.9066,291.8524 C395.9066,291.8524 418.85,299.0895 418.85,304.7295 C418.85,310.3695 410.57,314.5995 397.13,317.4095 " fill="none" id="NotificationFilter-NotificationFilter" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="384.06,319.5195,393.5825,322.0337,388.9961,318.7225,392.3073,314.136,384.06,319.5195" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="388.9961" x2="396.895" y1="318.7225" y2="317.4495"/><polygon fill="#FFFFFF" points="384.06,289.9395,389.3457,294.8448,395.9066,291.8524,390.6209,286.9471,384.06,289.9395" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="27" x="424.85" y="309.8232">next</text><!--MD5=[72331a5cccb6695e426330c5d97a3e2c]
+reverse link DeliveryChannel to InAppChannel--><path d="M651.35,527.0695 C651.35,542.2595 651.35,557.2195 651.35,567.6295 " fill="none" id="DeliveryChannel&lt;-InAppChannel" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="644.35,526.9595,651.35,506.9595,658.35,526.9595,644.35,526.9595" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[eb06174434e53a2db7be7868bad22a15]
+reverse link DeliveryChannel to EmailChannel--><path d="M719.74,519.0795 C743.21,536.8895 767.62,555.3895 783.76,567.6295 " fill="none" id="DeliveryChannel&lt;-EmailChannel" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="715.45,524.6195,703.74,506.9595,723.91,513.4595,715.45,524.6195" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[a0e465bb1f2e51ab33fe40153b4a39a8]
+reverse link DeliveryChannel to WebhookChannel--><path d="M577.37,518.5695 C551.49,536.5295 524.48,555.2795 506.67,567.6295 " fill="none" id="DeliveryChannel&lt;-WebhookChannel" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="573.68,512.6095,594.11,506.9595,581.67,524.1095,573.68,512.6095" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[ee4d95baa3efe49220a1bcf2c367487e]
+link DeliveryChannelFactory to DeliveryChannel--><path d="M651.35,357.5695 C651.35,357.5695 651.35,395.2395 651.35,412.5395 " fill="none" id="DeliveryChannelFactory-DeliveryChannel" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="651.35,425.6195,655.35,416.6195,651.35,420.6195,647.35,416.6195,651.35,425.6195" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="651.35" x2="651.35" y1="420.6195" y2="412.6195"/><polygon fill="#FFFFFF" points="651.35,345.5695,647.35,351.5695,651.35,357.5695,655.35,351.5695,651.35,345.5695" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[0b7d415e859927c801ab1f2f726e9a5b]
+link EmailChannel to EmailGateway--><path d="M802.35,598.0295 C802.35,612.9495 802.35,636.4495 802.35,653.0995 " fill="none" id="EmailChannel-&gt;EmailGateway" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="802.35,658.4695,806.35,649.4695,802.35,653.4695,798.35,649.4695,802.35,658.4695" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[8526aac5ca103ad9a4edd6f96e8af815]
+reverse link EmailGateway to SimulatedEmailGateway--><path d="M802.35,709.0595 C802.35,723.0995 802.35,738.5795 802.35,749.4695 " fill="none" id="EmailGateway&lt;-SimulatedEmailGateway" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="795.35,709.0295,802.35,689.0295,809.35,709.0295,795.35,709.0295" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[0af98378d55107182f15cdeab7ac5052]
+link NotificationRequestedHandler to NotificationFilter--><path d="M221.35,183.9195 C221.35,200.1295 221.35,220.1395 221.35,239.1195 " fill="none" id="NotificationRequestedHandler-&gt;NotificationFilter" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="221.35,244.4495,225.35,235.4495,221.35,239.4495,217.35,235.4495,221.35,244.4495" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[05254eed2fc01cfbf6868a4554d5189e]
+link NotificationRequestedHandler to DeliveryChannelFactory--><path d="M315.45,183.8195 C380.14,206.9095 466.46,237.7295 535.4,262.3395 " fill="none" id="NotificationRequestedHandler-&gt;DeliveryChannelFactory" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="540.34,264.0995,533.194,257.322,535.6274,262.4287,530.5207,264.8621,540.34,264.0995" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[19d81d370f6685ce5bb5ff08630fbee2]
+link NotificationRequestedHandler to InboxRepository--><path d="M112.71,183.8495 C84.61,198.0095 57.69,217.6995 41.35,244.7295 C-18.88,344.3795 10.27,394.5095 41.35,506.7295 C47.19,527.8195 60.72,548.9295 71.42,563.3495 " fill="none" id="NotificationRequestedHandler-&gt;InboxRepository" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="74.64,567.6095,72.4016,558.0184,71.624,563.6215,66.0209,562.844,74.64,567.6095" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[898f7e5fed0b812c49bc96507843cf2e]
+link DuplicateFilter to InboxRepository--><path d="M260.95,481.2695 C224.25,502.3895 154.96,542.2595 115.6,564.8995 " fill="none" id="DuplicateFilter-&gt;InboxRepository" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="110.95,567.5795,120.7455,566.556,115.2833,565.085,116.7543,559.6228,110.95,567.5795" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[0d8e274b41e0e546d454690edd4f2c37]
+@startuml class-notification
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title ShowPulse - notification-service: Chain of Responsibility, Strategy, Factory
+
+abstract class MessageHandler
+class NotificationRequestedHandler {
+  # validate(r : NotificationRequested)
+  # process(r : NotificationRequested)
+}
+MessageHandler <|- - NotificationRequestedHandler
+
+abstract class NotificationFilter <<Chain of Responsibility>> {
+  - next : NotificationFilter
+  + {static} chain(first, rest...) : NotificationFilter
+  + apply(r : NotificationRequested) : Decision {final}
+  # {abstract} check(r : NotificationRequested) : Decision
+}
+class DuplicateFilter
+class QuietHoursFilter
+NotificationFilter <|- - DuplicateFilter
+NotificationFilter <|- - QuietHoursFilter
+NotificationFilter o- -> NotificationFilter : next
+
+interface DeliveryChannel <<Strategy>> {
+  + type() : ChannelType
+  + deliver(r : NotificationRequested, message : String) : boolean
+}
+class InAppChannel
+class EmailChannel
+class WebhookChannel
+DeliveryChannel <|.. InAppChannel
+DeliveryChannel <|.. EmailChannel
+DeliveryChannel <|.. WebhookChannel
+class DeliveryChannelFactory <<Factory>> {
+  + forType(t : ChannelType) : DeliveryChannel
+  + {static} standard(g : EmailGateway) : DeliveryChannelFactory
+}
+DeliveryChannelFactory o- -> DeliveryChannel
+interface EmailGateway
+class SimulatedEmailGateway
+EmailChannel - -> EmailGateway
+EmailGateway <|.. SimulatedEmailGateway
+
+class InboxRepository
+NotificationRequestedHandler - -> NotificationFilter
+NotificationRequestedHandler - -> DeliveryChannelFactory
+NotificationRequestedHandler - -> InboxRepository
+DuplicateFilter - -> InboxRepository
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

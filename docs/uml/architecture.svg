@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="663px" preserveAspectRatio="none" style="width:1694px;height:663px;" version="1.1" viewBox="0 0 1694 663" width="1694px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="326" x="685" y="12.5938">ShowPulse - service boundaries and communication</text><!--MD5=[00a574fea3a1039fd5a99d968006d719]
+cluster SUB--><rect fill="#FFFFFF" height="469.5" rx="4" ry="4" style="stroke: #000000; stroke-width: 1.5;" width="190" x="22" y="179.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="174" x="30" y="194.3232">subscription-service :8082</text><!--MD5=[eea1e507a1d9f028c249f3f056e37be5]
+cluster CAT--><rect fill="#FFFFFF" height="291" rx="4" ry="4" style="stroke: #000000; stroke-width: 1.5;" width="349" x="1134" y="361.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="141" x="1238" y="376.3232">catalog-service :8081</text><!--MD5=[ad3a65dfe646fa22c4cd6523ffd4e349]
+cluster NOT--><rect fill="#FFFFFF" height="286" rx="4" ry="4" style="stroke: #000000; stroke-width: 1.5;" width="256" x="585" y="187.2295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="169" x="628.5" y="201.8232">notification-service :8083</text><!--MD5=[10fe292aa07814f2dc250ec24a5de703]
+cluster MQ--><rect fill="#FFFFFF" height="94" rx="4" ry="4" style="stroke: #000000; stroke-width: 1.5;" width="726" x="236" y="538.2295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="297" x="450.5" y="552.8232">RabbitMQ (topic exchange showpulse.events)</text><!--MD5=[8596636cc728d01b2fb4894c18d5c658]
+entity sapi--><rect fill="#FFFFFF" height="51.459" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="117" x="70.5" y="231.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="65.5" y="236.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="65.5" y="273.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="97" x="80.5" y="254.3232">SubscriptionApi</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="91" x="80.5" y="270.0527">(our REST API)</text><!--MD5=[959ce24232659bf2fd1d0c76912e4149]
+entity mgr--><rect fill="#FFFFFF" height="35.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="152" x="44" y="413.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="39" y="418.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="39" y="439.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="132" x="54" y="436.3232">SubscriptionManager</text><!--MD5=[b854d99f915783cfb285ed2177545325]
+entity sdb--><path d="M68.5,583.2295 C68.5,573.2295 120,573.2295 120,573.2295 C120,573.2295 171.5,573.2295 171.5,583.2295 L171.5,623.6885 C171.5,633.6885 120,633.6885 120,633.6885 C120,633.6885 68.5,633.6885 68.5,623.6885 L68.5,583.2295 " fill="#FFFFFF" style="stroke: #333333; stroke-width: 1.5;"/><path d="M68.5,583.2295 C68.5,593.2295 120,593.2295 120,593.2295 C120,593.2295 171.5,593.2295 171.5,583.2295 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="48" x="78.5" y="609.8232">users +</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="83" x="78.5" y="625.5527">subscriptions</text><!--MD5=[aaab16b4223d2adeb0e6c6610bb32775]
+entity capi--><rect fill="#FFFFFF" height="35.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="87" x="1307.5" y="413.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="1302.5" y="418.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="1302.5" y="439.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="67" x="1317.5" y="436.3232">CatalogApi</text><!--MD5=[4e17860bbeb46249bdbfa4c5755ac524]
+entity prov--><rect fill="#FFFFFF" height="67.1885" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="166" x="1301" y="569.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="1296" y="574.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="1296" y="626.918"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="100" x="1311" y="592.3232">Caching (Proxy)</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="146" x="1311" y="608.0527">-&gt; Resilient (Decorator)</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="131" x="1311" y="623.7822">-&gt; TvMaze (Adapter)</text><!--MD5=[80edb873587c6931fb250104979f709f]
+entity track--><rect fill="#FFFFFF" height="35.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="117" x="1150.5" y="413.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="1145.5" y="418.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="1145.5" y="439.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="97" x="1160.5" y="436.3232">EpisodeTracker</text><!--MD5=[c05ab5538c6eb65f2b2f965ec44bf6fa]
+entity tdb--><path d="M1149.5,590.7295 C1149.5,580.7295 1205,580.7295 1205,580.7295 C1205,580.7295 1260.5,580.7295 1260.5,590.7295 L1260.5,615.459 C1260.5,625.459 1205,625.459 1205,625.459 C1205,625.459 1149.5,625.459 1149.5,615.459 L1149.5,590.7295 " fill="#FFFFFF" style="stroke: #333333; stroke-width: 1.5;"/><path d="M1149.5,590.7295 C1149.5,600.7295 1205,600.7295 1205,600.7295 C1205,600.7295 1260.5,600.7295 1260.5,590.7295 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="91" x="1159.5" y="617.3232">tracked shows</text><!--MD5=[48a6e1b6886fb367e5cbe38b788caf31]
+entity napi--><rect fill="#FFFFFF" height="35.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="110" x="715" y="239.2295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="710" y="244.2295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="710" y="264.959"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="90" x="725" y="261.8232">NotificationApi</text><!--MD5=[f2ae232240a0e72921e100317d96e147]
+entity chain--><rect fill="#FFFFFF" height="51.459" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="129" x="601.5" y="406.2295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="596.5" y="411.2295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="596.5" y="447.6885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="78" x="611.5" y="428.8232">filter chain +</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="109" x="611.5" y="444.5527">delivery channels</text><!--MD5=[4e44756bfdacd788fca82f934a084a31]
+entity ndb--><path d="M771,419.2295 C771,409.2295 798,409.2295 798,409.2295 C798,409.2295 825,409.2295 825,419.2295 L825,443.959 C825,453.959 798,453.959 798,453.959 C798,453.959 771,453.959 771,443.959 L771,419.2295 " fill="#FFFFFF" style="stroke: #333333; stroke-width: 1.5;"/><path d="M771,419.2295 C771,429.2295 798,429.2295 798,429.2295 C798,429.2295 825,429.2295 825,419.2295 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="34" x="781" y="445.8232">inbox</text><!--MD5=[1e0e2dbac2f3cca3269c18ad1edf5798]
+entity q1--><path d="M527.5,590.2295 L714.5,590.2295 C719.5,590.2295 719.5,603.0942 719.5,603.0942 C719.5,603.0942 719.5,615.959 714.5,615.959 L527.5,615.959 C522.5,615.959 522.5,603.0942 522.5,603.0942 C522.5,603.0942 522.5,590.2295 527.5,590.2295 " fill="#FFFFFF" style="stroke: #333333; stroke-width: 1.5;"/><path d="M714.5,590.2295 C709.5,590.2295 709.5,603.0942 709.5,603.0942 C709.5,615.959 714.5,615.959 714.5,615.959 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="177" x="527.5" y="607.8232">catalog.subscription-created</text><!--MD5=[5aa9fe14e2b4221da937042b0842c101]
+entity q2--><path d="M764.5,590.2295 L941.5,590.2295 C946.5,590.2295 946.5,603.0942 946.5,603.0942 C946.5,603.0942 946.5,615.959 941.5,615.959 L764.5,615.959 C759.5,615.959 759.5,603.0942 759.5,603.0942 C759.5,603.0942 759.5,590.2295 764.5,590.2295 " fill="#FFFFFF" style="stroke: #333333; stroke-width: 1.5;"/><path d="M941.5,590.2295 C936.5,590.2295 936.5,603.0942 936.5,603.0942 C936.5,615.959 941.5,615.959 941.5,615.959 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="167" x="764.5" y="607.8232">subscription.episode-aired</text><!--MD5=[069eaaec29a6b8c454d568e733f4751e]
+entity q3--><path d="M257,590.2295 L477,590.2295 C482,590.2295 482,603.0942 482,603.0942 C482,603.0942 482,615.959 477,615.959 L257,615.959 C252,615.959 252,603.0942 252,603.0942 C252,603.0942 252,590.2295 257,590.2295 " fill="#FFFFFF" style="stroke: #333333; stroke-width: 1.5;"/><path d="M477,590.2295 C472,590.2295 472,603.0942 472,603.0942 C472,615.959 477,615.959 477,615.959 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="210" x="257" y="607.8232">notification.notification-requested</text><!--MD5=[4a65e84059005d12693a083370a06717]
+entity client--><ellipse cx="770" cy="33.2295" fill="#FFFFFF" rx="8" ry="8" style="stroke: #333333; stroke-width: 1.5;"/><path d="M770,41.2295 L770,68.2295 M757,49.2295 L783,49.2295 M770,68.2295 L757,83.2295 M770,68.2295 L783,83.2295 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="53" x="659" y="98.3232">Browser</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="222" x="659" y="114.0527">(web-ui page :8080, curl, demo.sh)</text><!--MD5=[79e6c0971ccf511d2d55fece16546d9f]
+entity tvmaze--><path d="M1560.4316,582.8387 C1562.594,576.8192 1566.8317,575.4017 1571.6656,580.0165 C1574.2211,574.7127 1578.4714,573.541 1582.258,578.7795 C1585.5166,573.1705 1589.4986,573.5745 1593.5489,577.8777 C1595.983,572.8415 1599.4912,571.1329 1604.0462,575.5133 C1606.8958,570.03 1610.7516,569.2448 1614.5118,574.637 C1617.957,568.5168 1623.3727,569.5963 1626.5984,574.8698 C1630.908,570.481 1635.3468,571.031 1637.8505,576.8587 C1641.6464,572.3271 1644.949,572.921 1647.5181,578.0823 C1651.8746,573.9927 1656.5551,575.1358 1658.7504,580.6184 C1662.905,574.4237 1667.8359,574.4584 1671.2029,581.3669 C1677.4638,582.7542 1679.8486,588.58 1675.1484,593.5245 C1680.5888,595.8932 1681.8189,599.0243 1678.3288,604.0831 C1682.7349,609.0206 1681.8022,614.8495 1675.0305,616.9137 C1679.154,621.9876 1676.4478,626.2975 1670.8772,627.6057 C1668.1644,632.2513 1663.7935,633.6501 1660.3741,628.3522 C1657.184,632.967 1653.2845,634.076 1649.4998,629.0208 C1645.7295,635.4631 1640.149,634.9828 1636.2777,629.1293 C1632.8836,633.2111 1629.4409,633.7335 1626.8018,628.3717 C1623.7818,634.5536 1618.8012,634.0097 1615.4557,628.6928 C1612.9595,634.3694 1607.3563,635.0705 1603.8367,629.7765 C1599.8315,635.0594 1594.956,634.3931 1591.8056,628.8285 C1588.2343,633.1246 1583.9597,632.5976 1581.8032,627.3462 C1579.2038,633.1586 1575.3373,632.9391 1571.2983,628.8781 C1567.4044,634.8139 1561.9037,632.9694 1559.1649,627.6347 C1552.5701,625.7066 1551.5334,621.5578 1556.6617,616.8969 C1549.0701,615.5059 1548.3528,609.4167 1552.7468,604.3006 C1547.6266,599.8817 1549.2012,594.826 1555.467,593.1965 C1552.2733,587.6559 1554.5097,584.01 1560.4316,582.8387 " fill="#F4F4F4" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="50" x="1565.5" y="600.3232">TVmaze</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="97" x="1565.5" y="616.0527">public REST API</text><!--MD5=[07b28e4ab14dd080a64abe5dcbedc759]
+entity hook--><path d="M995.1365,589.1133 C999.2486,581.0701 1005.0433,580.355 1010.2553,588.0572 C1013.8562,582.7919 1018.8098,583.8587 1021.8618,588.6883 C1025.3794,581.7281 1030.2281,582.1275 1034.7961,587.5951 C1038.2243,579.56 1044.4697,579.0073 1050.0678,585.2789 C1054.1827,580.6902 1059.7073,580.8827 1062.2013,587.0992 C1067.7285,580.6376 1072.0347,581.3202 1076.1779,588.5156 C1079.7447,582.5577 1086.0557,582.5553 1088.8466,589.2901 C1093.0161,581.8018 1097.6732,582.2613 1102.2705,588.8831 C1109.7128,592.5915 1111.0325,599.86 1104.0879,605.1735 C1109.4395,611.1527 1108.0072,616.0825 1101.1172,619.5282 C1098.5765,625.2903 1092.6015,626.1009 1088.6902,621.1126 C1084.7872,627.669 1079.8166,627.5605 1075.3393,621.7317 C1072.2523,628.6947 1067.4944,627.8338 1063.0948,623.1065 C1059.0285,631.1217 1054.6683,631.8016 1048.7791,624.8501 C1045.309,630.2367 1040.6328,631.5351 1036.8302,625.1887 C1030.8721,631.4866 1025.8566,629.5214 1023.2462,621.9175 C1017.7257,628.0459 1012.7831,628.3469 1008.4305,620.6646 C1002.9444,626.6702 998.7567,625.5932 995.2405,618.657 C985.5662,618.2017 981.736,612.2105 987.2702,603.6682 C982.6799,594.8977 986.4005,590.6814 995.1365,589.1133 " fill="#F4F4F4" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="92" x="1002" y="607.8232">User webhook</text><!--MD5=[2a1e8b4cca2c78078e92d78303f35088]
+link client to sapi--><path d="M658.71,103.3495 C523.9,142.2595 301.39,206.4795 192.71,237.8395 " fill="none" id="client-&gt;sapi" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="187.62,239.3095,197.3753,240.664,192.4249,237.9265,195.1624,232.9761,187.62,239.3095" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="32" x="507" y="160.3232">REST</text><!--MD5=[61b802173331a74c2362644a290cdd79]
+link client to capi--><path d="M881.19,116.7095 C991.56,165.1895 1162.02,249.2895 1288,353.7295 C1307.33,369.7495 1325.01,392.3995 1336.69,408.9895 " fill="none" id="client-&gt;capi" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="1339.83,413.4895,1337.9889,403.8143,1336.981,409.3806,1331.4146,408.3727,1339.83,413.4895" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="32" x="1188" y="262.3232">REST</text><!--MD5=[63f55c985f4c90ee03a25b86679dfb6b]
+link client to napi--><path d="M770,116.9595 C770,154.2295 770,205.2495 770,234.0595 " fill="none" id="client-&gt;napi" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="770,239.1695,774,230.1695,770,234.1695,766,230.1695,770,239.1695" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="32" x="771" y="160.3232">REST</text><!--MD5=[a3b7ec3fbed9f318b111ca56347dd0f3]
+link sapi to mgr--><path d="M127.71,282.9495 C125.96,316.4095 122.87,375.6595 121.18,408.0495 " fill="none" id="sapi-&gt;mgr" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="120.9,413.3895,125.3583,404.6075,121.1575,408.3961,117.3689,404.1954,120.9,413.3895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[adc39063cfde650eadc413498d9ba0bc]
+link mgr to sdb--><path d="M120,449.9195 C120,477.5095 120,532.2295 120,568.0095 " fill="none" id="mgr-&gt;sdb" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="120,573.1495,124,564.1495,120,568.1495,116,564.1495,120,573.1495" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[05f54cc43409117b639865f5a610de85]
+link mgr to capi--><path d="M137.57,413.5995 C161.98,389.8695 208.73,349.4495 258,333.7295 C302.88,319.4095 316.89,333.2195 364,333.7295 C466.68,334.8395 1195.83,308.4595 1288,353.7295 C1311.62,365.3295 1329.32,390.4295 1339.85,409.0495 " fill="none" id="mgr-&gt;capi" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="1342.37,413.6295,1341.5339,403.8162,1339.9588,409.2493,1334.5256,407.6742,1342.37,413.6295" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="65" x="278.5" y="326.3232">sync REST</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="104" x="259" y="342.0527">GET /shows/{id}</text><!--MD5=[a22614bd1df417307d129c1cac559f40]
+link capi to prov--><path d="M1354.35,449.9195 C1359.55,476.6295 1369.69,528.7495 1376.66,564.5195 " fill="none" id="capi-&gt;prov" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="1377.66,569.6695,1379.8604,560.0696,1376.7014,564.7622,1372.0088,561.6033,1377.66,569.6695" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[2e2cb11cd773e7f0b4408c418bd5e495]
+link prov to tvmaze--><path d="M1467.04,603.2295 C1492.62,603.2295 1520.5,603.2295 1545.04,603.2295 " fill="none" id="prov-&gt;tvmaze" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="1550.22,603.2295,1541.22,599.2295,1545.22,603.2295,1541.22,607.2295,1550.22,603.2295" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="42" x="1487.75" y="596.8232">HTTPS</text><!--MD5=[6fb25f968ac89542410a66d2c33d85b2]
+link track to tdb--><path d="M1208.59,449.9195 C1207.9,479.3895 1206.47,539.8195 1205.64,575.0595 " fill="none" id="track-&gt;tdb" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="1205.51,580.4895,1209.7146,571.5832,1205.6243,575.4908,1201.7167,571.4004,1205.51,580.4895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[eebbac3480a88766918bfb265ae3af4e]
+link napi to ndb--><path d="M772.79,275.3995 C777.68,305.5295 787.84,368.1395 793.66,403.9795 " fill="none" id="napi-&gt;ndb" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="794.48,409.0695,796.9863,399.5449,793.6789,404.1341,789.0897,400.8267,794.48,409.0695" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[303401cde49a3adfa441b225f357a102]
+link chain to ndb--><path d="M730.71,431.7295 C742.44,431.7295 754.17,431.7295 765.9,431.7295 " fill="none" id="chain-&gt;ndb" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="770.93,431.7295,761.93,427.7295,765.93,431.7295,761.93,435.7295,770.93,431.7295" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[de06559f3116d346ef5984a0b5df4dc9]
+link chain to hook--><path d="M703.75,457.4195 C718.08,465.9495 734.86,474.9295 751,481.2295 C841.48,516.5695 877.28,486.4595 964,530.2295 C986.76,541.7195 1008.51,560.6495 1024.17,576.2195 " fill="none" id="chain-&gt;hook" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="1028.01,580.0995,1024.5117,570.8929,1024.4888,576.5497,1018.832,576.5268,1028.01,580.0995" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="34" x="945" y="510.8232">POST</text><!--MD5=[3af44025408a71b2fc9da8bc16829e8d]
+link mgr to q1--><path d="M196.06,445.3095 C274.71,459.8695 400.06,487.4895 502,530.2295 C538.69,545.6095 577.44,571.0095 600.4,587.1695 " fill="none" id="mgr-&gt;q1" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="604.5,590.0695,599.4703,581.6018,600.4207,587.1782,594.8443,588.1286,604.5,590.0695" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="45" x="514" y="502.8232">publish</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="127" x="473" y="518.5527">subscription.created</text><!--MD5=[a117ee0eaaec1c8065bc04431355b8ff]
+reverse link track to q1--><path d="M1144.92,441.1895 C1027.16,456.7595 788.08,488.4295 786,489.2295 C722.8,513.4995 660.14,566.3595 633.87,590.1695 " fill="none" id="track&lt;-q1" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="1150.09,440.5095,1140.6424,437.7269,1145.1334,441.1666,1141.6937,445.6575,1150.09,440.5095" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[81953c09929c700431d1da01ab98be7a]
+link track to q2--><path d="M1175.45,449.7495 C1155.8,460.2295 1130.82,474.4595 1110,489.2295 C1091.75,502.1695 1092.64,513.6095 1072,522.2295 C1028.81,540.2595 1011.43,515.5195 967,530.2295 C929.71,542.5795 892.32,569.6695 870.99,586.8795 " fill="none" id="track-&gt;q2" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="866.94,590.1795,876.4474,587.6086,870.8206,587.0265,871.4027,581.3997,866.94,590.1795" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="45" x="1131" y="502.8232">publish</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="85" x="1111" y="518.5527">episode.aired</text><!--MD5=[165850b2249cf4b87a26fa7b1a7fce36]
+reverse link mgr to q2--><path d="M201.21,437.2595 C299.22,443.8195 468.61,458.7095 611,489.2295 C669.82,501.8395 685.51,504.7395 740,530.2295 C776.66,547.3795 815.69,574.4795 836.93,590.0795 " fill="none" id="mgr&lt;-q2" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="196.02,436.9095,204.7375,441.4927,201.0092,437.2383,205.2636,433.51,196.02,436.9095" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[b5ab17b8ae1f483a803512458cb4523f]
+link mgr to q3--><path d="M126.34,449.7995 C134.85,470.2995 152,504.1595 178,522.2295 C191.46,531.5795 198.49,524.9295 214,530.2295 C260.15,545.9995 310.83,571.6195 340.73,587.6695 " fill="none" id="mgr-&gt;q3" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="345.34,590.1595,339.3152,582.3684,340.9386,587.7873,335.5196,589.4107,345.34,590.1595" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="45" x="224.5" y="502.8232">publish</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="136" x="179" y="518.5527">notification.requested</text><!--MD5=[557a4cc0bda8b88fe59250978f673157]
+reverse link chain to q3--><path d="M617.86,460.0195 C551.81,497.4595 435.88,563.1795 388.3,590.1595 " fill="none" id="chain&lt;-q3" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="622.52,457.3795,612.7195,458.3544,618.1744,459.8525,616.6763,465.3074,622.52,457.3795" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[5308a201d4ddd1b1e2f09cebe93c5008]
+@startuml architecture
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title ShowPulse - service boundaries and communication
+top to bottom direction
+skinparam nodesep 40
+skinparam ranksep 60
+
+actor "Browser\n(web-ui page :8080, curl, demo.sh)" as client
+
+rectangle "subscription-service :8082" as SUB {
+  component "SubscriptionApi\n(our REST API)" as sapi
+  component SubscriptionManager as mgr
+  database "users +\nsubscriptions" as sdb
+}
+rectangle "catalog-service :8081" as CAT {
+  component CatalogApi as capi
+  component "Caching (Proxy)\n-> Resilient (Decorator)\n-> TvMaze (Adapter)" as prov
+  component EpisodeTracker as track
+  database "tracked shows" as tdb
+}
+rectangle "notification-service :8083" as NOT {
+  component NotificationApi as napi
+  component "filter chain +\ndelivery channels" as chain
+  database "inbox" as ndb
+}
+rectangle "RabbitMQ (topic exchange showpulse.events)" as MQ {
+  queue "catalog.subscription-created" as q1
+  queue "subscription.episode-aired" as q2
+  queue "notification.notification-requested" as q3
+}
+cloud "TVmaze\npublic REST API" as tvmaze
+cloud "User webhook" as hook
+
+client -down-> sapi : REST
+client -down-> capi : REST
+client -down-> napi : REST
+
+sapi -down-> mgr
+mgr -down-> sdb
+mgr -right-> capi : sync REST\nGET /shows/{id}
+capi -down-> prov
+prov -right-> tvmaze : HTTPS
+track -down-> tdb
+napi -down-> ndb
+chain -right-> ndb
+chain -down-> hook : POST
+
+mgr -down-> q1 : publish\nsubscription.created
+q1 -up-> track
+track -down-> q2 : publish\nepisode.aired
+q2 -up-> mgr
+mgr -down-> q3 : publish\nnotification.requested
+q3 -up-> chain
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

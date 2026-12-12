@@ -1,0 +1,71 @@
+@startuml class-common
+!include style.iuml
+title ShowPulse - common: event contracts, messaging, REST server
+
+interface Event {
+  + eventId() : String
+  + occurredAt() : String
+}
+class SubscriptionCreated <<record>> {
+  userId : int
+  showId : int
+  showName : String
+}
+class EpisodeAired <<record>> {
+  showId : int
+  showName : String
+  episodeId : int
+  season : int
+  number : int
+  episodeName : String
+  airstamp : String
+  + label() : String
+}
+class NotificationRequested <<record>> {
+  userId : int
+  userName : String
+  channel : ChannelType
+  email : String
+  webhookUrl : String
+  quietHoursStart : int
+  quietHoursEnd : int
+}
+Event <|.. SubscriptionCreated
+Event <|.. EpisodeAired
+Event <|.. NotificationRequested
+NotificationRequested *-- EpisodeAired : episode
+
+interface MessageBroker <<Observer: publish/subscribe>> {
+  + publish(routingKey : String, e : Event)
+  + subscribe(queue : String, routingKey : String, h : MessageHandler)
+  + close()
+}
+class RabbitMqBroker
+class InMemoryBroker
+MessageBroker <|.. RabbitMqBroker
+MessageBroker <|.. InMemoryBroker
+
+abstract class "MessageHandler<T>" as MessageHandler <<Template Method>> {
+  + handle(body : byte[]) {final}
+  # validate(e : T)
+  # {abstract} process(e : T)
+}
+MessageBroker ..> MessageHandler : delivers to
+
+class RestServer {
+  + {static} builder(port : int) : Builder
+  + port() : int
+  + close()
+}
+class "RestServer.Builder" as Builder <<Builder>> {
+  + get(path, handler) : Builder
+  + post(path, handler) : Builder
+  + delete(path, handler) : Builder
+  + resource(path, file, type) : Builder
+  + start() : RestServer
+}
+Builder ..> RestServer : creates
+RestServer ..> Request
+RestServer ..> Response
+RestServer ..> ApiException
+@enduml

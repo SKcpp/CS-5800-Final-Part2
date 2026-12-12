@@ -1,0 +1,17 @@
+@startuml v1-structure
+!include style.iuml
+title ShowPulse v1-initial (before refactoring)
+left to right direction
+node "catalog-service\n(1 class, 263 lines)" as cat {
+  component "handle(): 76-line if/else router\n+ TVmaze HTTP + JSON mapping\n+ cache map + tracking\n+ RabbitMQ publish" as ch
+}
+node "subscription-service\n(1 class, 223 lines)" as sub {
+  component "handle(): 98-line router\n+ validation + storage as ObjectNode\n+ inline RabbitMQ consumer" as sh
+}
+node "notification-service\n(1 class, 153 lines)" as not {
+  component "handle(): 86-line router\n+ duplicate / quiet-hours ifs\n+ channel if/else" as nh
+}
+sh --> ch : sync POST /shows/{id}/track
+ch --> sh : RabbitMQ episode.aired
+sh --> nh : sync POST /notifications\n(once per follower)
+@enduml

@@ -1,0 +1,26 @@
+@startuml seq-episode-aired
+!include style.iuml
+title ShowPulse - a new episode airs
+participant "Scheduler /\nPOST /admin/scan" as Sch
+participant "catalog-service" as C
+queue "RabbitMQ" as MQ
+participant "subscription-service" as S
+participant "notification-service" as N
+participant "Email / Webhook" as W
+
+Sch -> C : scanAll()
+C -> C : episodes(show): aired and not announced?
+C -> MQ : publish episode.aired
+MQ -> S : EpisodeAiredHandler.handle()
+loop each follower
+  S -> MQ : publish notification.requested (with user prefs)
+end
+MQ -> N : NotificationRequestedHandler.handle()
+N -> N : DuplicateFilter -> QuietHoursFilter -> Decision
+alt DELIVER
+  N -> W : DeliveryChannelFactory.forType(channel).deliver()
+else INBOX_ONLY
+  N -> N : status SILENT
+end
+N -> N : InboxRepository.save()
+@enduml

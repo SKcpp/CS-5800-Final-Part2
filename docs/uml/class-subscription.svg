@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="526px" preserveAspectRatio="none" style="width:1184px;height:526px;" version="1.1" viewBox="0 0 1184 526" width="1184px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="305" x="443.5" y="12.5938">ShowPulse - subscription-service (our REST API)</text><!--MD5=[be9789322d2eddf945402d3ebbe10939]
+class SubscriptionApi--><rect fill="#FFFFFF" height="53.7295" id="SubscriptionApi" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="190" x="504" y="23.7295"/><ellipse cx="546.5" cy="38.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M548.3594,42.9639 Q547.9219,43.1826 547.4219,43.292 Q546.9375,43.417 546.4063,43.417 Q544.4844,43.417 543.4688,42.1514 Q542.4688,40.8857 542.4688,38.4951 Q542.4688,36.1045 543.4688,34.8389 Q544.4844,33.5732 546.4063,33.5732 Q546.9375,33.5732 547.4375,33.6982 Q547.9375,33.8076 548.3594,34.042 L548.3594,36.1201 Q547.875,35.6826 547.4219,35.4795 Q546.9688,35.2607 546.4844,35.2607 Q545.4688,35.2607 544.9375,36.0889 Q544.4063,36.9014 544.4063,38.4951 Q544.4063,40.1045 544.9375,40.917 Q545.4688,41.7295 546.4844,41.7295 Q546.9688,41.7295 547.4219,41.5264 Q547.875,41.3232 548.3594,40.8701 L548.3594,42.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="97" x="565.5" y="43.4585">SubscriptionApi</text><line style="stroke: #333333; stroke-width: 1.5;" x1="505" x2="693" y1="53.7295" y2="53.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="178" x="510" y="70.3232">+start(port : int) : RestServer</text><!--MD5=[b832a341cdf0ee643d00e35a84d93f87]
+class SubscriptionManager--><rect fill="#FFFFFF" height="132.377" id="SubscriptionManager" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="327" x="435.5" y="138.7295"/><ellipse cx="529" cy="153.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M530.8594,157.9639 Q530.4219,158.1826 529.9219,158.292 Q529.4375,158.417 528.9063,158.417 Q526.9844,158.417 525.9688,157.1514 Q524.9688,155.8857 524.9688,153.4951 Q524.9688,151.1045 525.9688,149.8389 Q526.9844,148.5732 528.9063,148.5732 Q529.4375,148.5732 529.9375,148.6982 Q530.4375,148.8076 530.8594,149.042 L530.8594,151.1201 Q530.375,150.6826 529.9219,150.4795 Q529.4688,150.2607 528.9844,150.2607 Q527.9688,150.2607 527.4375,151.0889 Q526.9063,151.9014 526.9063,153.4951 Q526.9063,155.1045 527.4375,155.917 Q527.9688,156.7295 528.9844,156.7295 Q529.4688,156.7295 529.9219,156.5264 Q530.375,156.3232 530.8594,155.8701 L530.8594,157.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="132" x="548" y="158.4585">SubscriptionManager</text><line style="stroke: #333333; stroke-width: 1.5;" x1="436.5" x2="761.5" y1="168.7295" y2="168.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="257" x="441.5" y="185.3232">+createUser(r : NewUserRequest) : User</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="135" x="441.5" y="201.0527">+users() : List&lt;User&gt;</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="127" x="441.5" y="216.7822">+user(id : int) : User</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="315" x="441.5" y="232.5117">+subscribe(userId : int, showId : int) : Subscription</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="311" x="441.5" y="248.2412">+subscriptionsOf(userId : int) : List&lt;Subscription&gt;</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="242" x="441.5" y="263.9707">+unsubscribe(userId : int, showId : int)</text><!--MD5=[28b1d93c70b56b574c97cf9b25814cca]
+class CatalogClient--><rect fill="#FFFFFF" height="53.7295" id="CatalogClient" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="290" x="6" y="337.2295"/><ellipse cx="106" cy="352.2295" fill="#B4A7E5" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M103.0938,348.9014 L103.0938,347.2451 L108.7344,347.2451 L108.7344,348.9014 L106.8438,348.9014 L106.8438,355.0732 L108.7344,355.0732 L108.7344,356.7295 L103.0938,356.7295 L103.0938,355.0732 L104.9844,355.0732 L104.9844,348.9014 L103.0938,348.9014 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="82" x="125" y="356.9585">CatalogClient</text><line style="stroke: #333333; stroke-width: 1.5;" x1="7" x2="295" y1="367.2295" y2="367.2295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="278" x="12" y="383.8232">+showName(showId : int) : Optional&lt;String&gt;</text><!--MD5=[0fccd8058073d88478a8cd2e27dabace]
+class HttpCatalogClient--><rect fill="#FFFFFF" height="30" id="HttpCatalogClient" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="139" x="81.5" y="479.2295"/><ellipse cx="95.5" cy="494.2295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M97.3594,498.4639 Q96.9219,498.6826 96.4219,498.792 Q95.9375,498.917 95.4063,498.917 Q93.4844,498.917 92.4688,497.6514 Q91.4688,496.3857 91.4688,493.9951 Q91.4688,491.6045 92.4688,490.3389 Q93.4844,489.0732 95.4063,489.0732 Q95.9375,489.0732 96.4375,489.1982 Q96.9375,489.3076 97.3594,489.542 L97.3594,491.6201 Q96.875,491.1826 96.4219,490.9795 Q95.9688,490.7607 95.4844,490.7607 Q94.4688,490.7607 93.9375,491.5889 Q93.4063,492.4014 93.4063,493.9951 Q93.4063,495.6045 93.9375,496.417 Q94.4688,497.2295 95.4844,497.2295 Q95.9688,497.2295 96.4219,497.0264 Q96.875,496.8232 97.3594,496.3701 L97.3594,498.4639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="109" x="108.5" y="498.9585">HttpCatalogClient</text><!--MD5=[093c210125347143eef5bb9199eae634]
+class UserRepository--><rect fill="#FFFFFF" height="53.7295" id="UserRepository" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="151" x="1022.5" y="337.2295"/><ellipse cx="1047.75" cy="352.2295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M1049.6094,356.4639 Q1049.1719,356.6826 1048.6719,356.792 Q1048.1875,356.917 1047.6563,356.917 Q1045.7344,356.917 1044.7188,355.6514 Q1043.7188,354.3857 1043.7188,351.9951 Q1043.7188,349.6045 1044.7188,348.3389 Q1045.7344,347.0732 1047.6563,347.0732 Q1048.1875,347.0732 1048.6875,347.1982 Q1049.1875,347.3076 1049.6094,347.542 L1049.6094,349.6201 Q1049.125,349.1826 1048.6719,348.9795 Q1048.2188,348.7607 1047.7344,348.7607 Q1046.7188,348.7607 1046.1875,349.5889 Q1045.6563,350.4014 1045.6563,351.9951 Q1045.6563,353.6045 1046.1875,354.417 Q1046.7188,355.2295 1047.7344,355.2295 Q1048.2188,355.2295 1048.6719,355.0264 Q1049.125,354.8232 1049.6094,354.3701 L1049.6094,356.4639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="96" x="1063.25" y="356.9585">UserRepository</text><line style="stroke: #333333; stroke-width: 1.5;" x1="1023.5" x2="1172.5" y1="367.2295" y2="367.2295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="139" x="1028.5" y="383.8232">+findAll() : List&lt;User&gt;</text><!--MD5=[8cb61edb30e29c1e32ddb687c0ab6f7a]
+class SubscriptionRepository--><rect fill="#FFFFFF" height="53.7295" id="SubscriptionRepository" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="304" x="331" y="337.2295"/><ellipse cx="407.5" cy="352.2295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M409.3594,356.4639 Q408.9219,356.6826 408.4219,356.792 Q407.9375,356.917 407.4063,356.917 Q405.4844,356.917 404.4688,355.6514 Q403.4688,354.3857 403.4688,351.9951 Q403.4688,349.6045 404.4688,348.3389 Q405.4844,347.0732 407.4063,347.0732 Q407.9375,347.0732 408.4375,347.1982 Q408.9375,347.3076 409.3594,347.542 L409.3594,349.6201 Q408.875,349.1826 408.4219,348.9795 Q407.9688,348.7607 407.4844,348.7607 Q406.4688,348.7607 405.9375,349.5889 Q405.4063,350.4014 405.4063,351.9951 Q405.4063,353.6045 405.9375,354.417 Q406.4688,355.2295 407.4844,355.2295 Q407.9688,355.2295 408.4219,355.0264 Q408.875,354.8232 409.3594,354.3701 L409.3594,356.4639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="143" x="426.5" y="356.9585">SubscriptionRepository</text><line style="stroke: #333333; stroke-width: 1.5;" x1="332" x2="634" y1="367.2295" y2="367.2295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="292" x="337" y="383.8232">+followersOf(showId : int) : List&lt;Subscription&gt;</text><!--MD5=[9928274bf42cb24389242caa3f0d41de]
+class MessageHandler--><rect fill="#FFFFFF" height="30" id="MessageHandler" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="135" x="855.5" y="35.7295"/><ellipse cx="869.5" cy="50.7295" fill="#A9DCDF" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M868.9063,46.9639 L868.0313,50.8389 L869.7969,50.8389 L868.9063,46.9639 Z M867.7656,45.2451 L870.0625,45.2451 L872.625,54.7295 L870.75,54.7295 L870.1563,52.3857 L867.6563,52.3857 L867.0781,54.7295 L865.2031,54.7295 L867.7656,45.2451 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="105" x="882.5" y="55.4585">MessageHandler</text><!--MD5=[55a682c6bf55e2c0776c49f4c90e960e]
+class EpisodeAiredHandler--><rect fill="#FFFFFF" height="30" id="EpisodeAiredHandler" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="162" x="842" y="189.7295"/><ellipse cx="856" cy="204.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M857.8594,208.9639 Q857.4219,209.1826 856.9219,209.292 Q856.4375,209.417 855.9063,209.417 Q853.9844,209.417 852.9688,208.1514 Q851.9688,206.8857 851.9688,204.4951 Q851.9688,202.1045 852.9688,200.8389 Q853.9844,199.5732 855.9063,199.5732 Q856.4375,199.5732 856.9375,199.6982 Q857.4375,199.8076 857.8594,200.042 L857.8594,202.1201 Q857.375,201.6826 856.9219,201.4795 Q856.4688,201.2607 855.9844,201.2607 Q854.9688,201.2607 854.4375,202.0889 Q853.9063,202.9014 853.9063,204.4951 Q853.9063,206.1045 854.4375,206.917 Q854.9688,207.7295 855.9844,207.7295 Q856.4688,207.7295 856.9219,207.5264 Q857.375,207.3232 857.8594,206.8701 L857.8594,208.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="132" x="869" y="209.4585">EpisodeAiredHandler</text><!--MD5=[3fd616f346a44cd59a91eb10b19e157c]
+class User--><rect fill="#FFFFFF" height="41.459" id="User" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="82" x="812" y="473.7295"/><ellipse cx="826" cy="494.459" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M827.8594,498.6934 Q827.4219,498.9121 826.9219,499.0215 Q826.4375,499.1465 825.9063,499.1465 Q823.9844,499.1465 822.9688,497.8809 Q821.9688,496.6152 821.9688,494.2246 Q821.9688,491.834 822.9688,490.5684 Q823.9844,489.3027 825.9063,489.3027 Q826.4375,489.3027 826.9375,489.4277 Q827.4375,489.5371 827.8594,489.7715 L827.8594,491.8496 Q827.375,491.4121 826.9219,491.209 Q826.4688,490.9902 825.9844,490.9902 Q824.9688,490.9902 824.4375,491.8184 Q823.9063,492.6309 823.9063,494.2246 Q823.9063,495.834 824.4375,496.6465 Q824.9688,497.459 825.9844,497.459 Q826.4688,497.459 826.9219,497.2559 Q827.375,497.0527 827.8594,496.5996 L827.8594,498.6934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="56" x="837" y="491.3232">«record»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="30" x="850" y="507.0527">User</text><!--MD5=[589be9c0c1480c952784f2357475e5f4]
+class NewUserRequest--><rect fill="#FFFFFF" height="65.1885" id="NewUserRequest" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="153" x="670.5" y="331.7295"/><ellipse cx="690.35" cy="352.459" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M692.2094,356.6934 Q691.7719,356.9121 691.2719,357.0215 Q690.7875,357.1465 690.2563,357.1465 Q688.3344,357.1465 687.3188,355.8809 Q686.3188,354.6152 686.3188,352.2246 Q686.3188,349.834 687.3188,348.5684 Q688.3344,347.3027 690.2563,347.3027 Q690.7875,347.3027 691.2875,347.4277 Q691.7875,347.5371 692.2094,347.7715 L692.2094,349.8496 Q691.725,349.4121 691.2719,349.209 Q690.8188,348.9902 690.3344,348.9902 Q689.3188,348.9902 688.7875,349.8184 Q688.2563,350.6309 688.2563,352.2246 Q688.2563,353.834 688.7875,354.6465 Q689.3188,355.459 690.3344,355.459 Q690.8188,355.459 691.2719,355.2559 Q691.725,355.0527 692.2094,354.5996 L692.2094,356.6934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="56" x="731.65" y="349.3232">«record»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="110" x="704.65" y="365.0527">NewUserRequest</text><line style="stroke: #333333; stroke-width: 1.5;" x1="671.5" x2="822.5" y1="373.1885" y2="373.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="141" x="676.5" y="389.7822">+toUser(id : int) : User</text><!--MD5=[545507b7baa8aade59e57dce916f0187]
+class Subscription--><rect fill="#FFFFFF" height="41.459" id="Subscription" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="107" x="429.5" y="473.7295"/><ellipse cx="443.5" cy="494.459" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M445.3594,498.6934 Q444.9219,498.9121 444.4219,499.0215 Q443.9375,499.1465 443.4063,499.1465 Q441.4844,499.1465 440.4688,497.8809 Q439.4688,496.6152 439.4688,494.2246 Q439.4688,491.834 440.4688,490.5684 Q441.4844,489.3027 443.4063,489.3027 Q443.9375,489.3027 444.4375,489.4277 Q444.9375,489.5371 445.3594,489.7715 L445.3594,491.8496 Q444.875,491.4121 444.4219,491.209 Q443.9688,490.9902 443.4844,490.9902 Q442.4688,490.9902 441.9375,491.8184 Q441.4063,492.6309 441.4063,494.2246 Q441.4063,495.834 441.9375,496.6465 Q442.4688,497.459 443.4844,497.459 Q443.9688,497.459 444.4219,497.2559 Q444.875,497.0527 445.3594,496.5996 L445.3594,498.6934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="56" x="467" y="491.3232">«record»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="77" x="456.5" y="507.0527">Subscription</text><!--MD5=[08e7926a162563cf53e1b0cf32838fd3]
+class MessageBroker--><rect fill="#FFFFFF" height="30" id="MessageBroker" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="129" x="858.5" y="349.2295"/><ellipse cx="872.5" cy="364.2295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M874.3594,368.4639 Q873.9219,368.6826 873.4219,368.792 Q872.9375,368.917 872.4063,368.917 Q870.4844,368.917 869.4688,367.6514 Q868.4688,366.3857 868.4688,363.9951 Q868.4688,361.6045 869.4688,360.3389 Q870.4844,359.0732 872.4063,359.0732 Q872.9375,359.0732 873.4375,359.1982 Q873.9375,359.3076 874.3594,359.542 L874.3594,361.6201 Q873.875,361.1826 873.4219,360.9795 Q872.9688,360.7607 872.4844,360.7607 Q871.4688,360.7607 870.9375,361.5889 Q870.4063,362.4014 870.4063,363.9951 Q870.4063,365.6045 870.9375,366.417 Q871.4688,367.2295 872.4844,367.2295 Q872.9688,367.2295 873.4219,367.0264 Q873.875,366.8232 874.3594,366.3701 L874.3594,368.4639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="99" x="885.5" y="368.9585">MessageBroker</text><!--MD5=[8779b89096c99109c423c0528f7bd71c]
+link SubscriptionApi to SubscriptionManager--><path d="M599,77.8595 C599,93.2695 599,113.5895 599,133.3895 " fill="none" id="SubscriptionApi-&gt;SubscriptionManager" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="599,138.4095,603,129.4095,599,133.4095,595,129.4095,599,138.4095" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[c20ee52d820cfdc90efd80a21b6a9cde]
+link SubscriptionManager to UserRepository--><path d="M762.77,255.5095 C836.88,278.2995 925.5,305.9295 1005,331.7295 C1009.08,333.0495 1013.25,334.4195 1017.47,335.8095 " fill="none" id="SubscriptionManager-&gt;UserRepository" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="1022.43,337.4495,1015.1448,330.8219,1017.6837,335.8769,1012.6287,338.4159,1022.43,337.4495" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[85dff7680981e963ceafc0b5fd95fe82]
+link SubscriptionManager to SubscriptionRepository--><path d="M550.81,271.1595 C535.09,292.4995 518.38,315.1995 505.47,332.7095 " fill="none" id="SubscriptionManager-&gt;SubscriptionRepository" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="502.28,337.0495,510.8384,332.1757,505.2455,333.0239,504.3974,327.4309,502.28,337.0495" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[af2aaf83b3d83d86f6c0b79422f1b005]
+link SubscriptionManager to CatalogClient--><path d="M435.36,263.2595 C365.22,287.9195 286.55,315.5795 229.76,335.5395 " fill="none" id="SubscriptionManager-&gt;CatalogClient" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="225.03,337.2095,234.8472,337.9985,229.7471,335.5514,232.1942,330.4512,225.03,337.2095" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[4a09f41357ffd4e58c12270ffea53f11]
+link SubscriptionManager to MessageBroker--><path d="M733.12,270.9295 C790.27,298.7095 852.19,328.8095 889.27,346.8295 " fill="none" id="SubscriptionManager-&gt;MessageBroker" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="894.11,349.1895,887.762,341.6593,889.6125,347.005,884.2668,348.8554,894.11,349.1895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[7b36e896cef0f52bc54b0454cfdd8d94]
+reverse link CatalogClient to HttpCatalogClient--><path d="M151,411.4995 C151,435.3195 151,462.7095 151,478.9595 " fill="none" id="CatalogClient&lt;-HttpCatalogClient" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="144,411.4395,151,391.4395,158,411.4395,144,411.4395" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[384e147b72e8bdae951d5d0c8f3ba0b7]
+reverse link MessageHandler to EpisodeAiredHandler--><path d="M923,85.8295 C923,118.3295 923,165.7195 923,189.2895 " fill="none" id="MessageHandler&lt;-EpisodeAiredHandler" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="none" points="916,85.7595,923,65.7595,930,85.7595,916,85.7595" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[0323a33010dcc15204e360a636d70583]
+link EpisodeAiredHandler to SubscriptionRepository--><path d="M894.95,219.7395 C866.44,233.6795 820.77,255.1795 780,270.7295 C714.97,295.5295 640.14,318.7995 581.86,335.7995 " fill="none" id="EpisodeAiredHandler-&gt;SubscriptionRepository" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="576.99,337.2195,586.75,338.5395,581.79,335.8195,584.51,330.8595,576.99,337.2195" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[1dcd1bcc4e61cda0f4f8d294a375f784]
+link EpisodeAiredHandler to UserRepository--><path d="M938.84,219.9795 C967.17,245.4795 1027.08,299.3995 1064.78,333.3295 " fill="none" id="EpisodeAiredHandler-&gt;UserRepository" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="1068.81,336.9495,1064.7962,327.9556,1065.0935,333.6047,1059.4445,333.902,1068.81,336.9495" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[a5fdcf68ef7cdc8ff9a5e8f31cc3168e]
+link EpisodeAiredHandler to MessageBroker--><path d="M923,219.9795 C923,248.3295 923,311.7995 923,343.8795 " fill="none" id="EpisodeAiredHandler-&gt;MessageBroker" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="923,349.1195,927,340.1195,923,344.1195,919,340.1195,923,349.1195" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[33565e117645c2e3b291e1ef3c1680a6]
+link NewUserRequest to User--><path d="M773.2,396.8695 C791.82,419.3595 816.44,449.0795 833.38,469.5295 " fill="none" id="NewUserRequest-&gt;User" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="836.66,473.4995,834.0128,464.0131,833.476,469.6444,827.8446,469.1075,836.66,473.4995" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="46" x="811" y="440.3232">creates</text><!--MD5=[735a3ef7641b41d5ec8e9b2441552fb7]
+link SubscriptionRepository to Subscription--><path d="M483,403.4395 C483,403.4395 483,443.1195 483,460.1095 " fill="none" id="SubscriptionRepository-Subscription" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="483,473.3395,487,464.3395,483,468.3395,479,464.3395,483,473.3395" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="483" x2="483" y1="468.3395" y2="460.3395"/><polygon fill="#FFFFFF" points="483,391.4395,479,397.4395,483,403.4395,487,397.4395,483,391.4395" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[6122a42ef3eb625904d9b9b0fc9fafda]
+link UserRepository to User--><path d="M1037.4907,396.8398 C1037.4907,396.8398 940.82,447.3495 902.14,467.5595 " fill="none" id="UserRepository-User" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="890.41,473.6895,900.2389,473.0636,894.8408,471.3725,896.5318,465.9744,890.41,473.6895" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="894.8408" x2="901.93" y1="471.3725" y2="467.6645"/><polygon fill="#FFFFFF" points="1048.13,391.2895,1040.9603,390.5182,1037.4907,396.8398,1044.6605,397.6111,1048.13,391.2895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[bde85c6d0a8b26aab312225a025ac7d6]
+@startuml class-subscription
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title ShowPulse - subscription-service (our REST API)
+
+class SubscriptionApi {
+  + start(port : int) : RestServer
+}
+class SubscriptionManager {
+  + createUser(r : NewUserRequest) : User
+  + users() : List<User>
+  + user(id : int) : User
+  + subscribe(userId : int, showId : int) : Subscription
+  + subscriptionsOf(userId : int) : List<Subscription>
+  + unsubscribe(userId : int, showId : int)
+}
+interface CatalogClient {
+  + showName(showId : int) : Optional<String>
+}
+class HttpCatalogClient
+class UserRepository {
+  + findAll() : List<User>
+}
+class SubscriptionRepository {
+  + followersOf(showId : int) : List<Subscription>
+}
+abstract class MessageHandler
+class EpisodeAiredHandler
+class User <<record>>
+class NewUserRequest <<record>> {
+  + toUser(id : int) : User
+}
+class Subscription <<record>>
+SubscriptionApi - -> SubscriptionManager
+SubscriptionManager - -> UserRepository
+SubscriptionManager - -> SubscriptionRepository
+SubscriptionManager - -> CatalogClient
+SubscriptionManager - -> MessageBroker
+CatalogClient <|.. HttpCatalogClient
+MessageHandler <|- - EpisodeAiredHandler
+EpisodeAiredHandler - -> SubscriptionRepository
+EpisodeAiredHandler - -> UserRepository
+EpisodeAiredHandler - -> MessageBroker
+NewUserRequest ..> User : creates
+SubscriptionRepository o- -> Subscription
+UserRepository o- -> User
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

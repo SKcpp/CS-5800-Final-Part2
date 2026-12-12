@@ -1,0 +1,50 @@
+# Whole system: RabbitMQ + the three services.
+#   docker compose up --build        (first run builds the images)
+#   RabbitMQ dashboard: http://localhost:15672  (guest / guest)
+services:
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  catalog-service:
+    build: { context: ., args: { SERVICE: catalog-service } }
+    environment:
+      PORT: "8081"
+      RABBITMQ_HOST: rabbitmq
+      TVMAZE_URL: https://api.tvmaze.com
+      SCAN_INTERVAL_SECONDS: "900"
+    ports: ["8081:8081"]
+    depends_on:
+      rabbitmq: { condition: service_healthy }
+
+  subscription-service:
+    build: { context: ., args: { SERVICE: subscription-service } }
+    environment:
+      PORT: "8082"
+      RABBITMQ_HOST: rabbitmq
+      CATALOG_URL: http://catalog-service:8081
+    ports: ["8082:8082"]
+    depends_on:
+      rabbitmq: { condition: service_healthy }
+
+  web-ui:
+    build: { context: ., args: { SERVICE: web-ui } }
+    environment:
+      PORT: "8080"
+    ports: ["8080:8080"]
+
+  notification-service:
+    build: { context: ., args: { SERVICE: notification-service } }
+    environment:
+      PORT: "8083"
+      RABBITMQ_HOST: rabbitmq
+    ports: ["8083:8083"]
+    depends_on:
+      rabbitmq: { condition: service_healthy }

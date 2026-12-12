@@ -1,0 +1,54 @@
+@startuml architecture
+!include style.iuml
+title ShowPulse - service boundaries and communication
+top to bottom direction
+skinparam nodesep 40
+skinparam ranksep 60
+
+actor "Browser\n(web-ui page :8080, curl, demo.sh)" as client
+
+rectangle "subscription-service :8082" as SUB {
+  component "SubscriptionApi\n(our REST API)" as sapi
+  component SubscriptionManager as mgr
+  database "users +\nsubscriptions" as sdb
+}
+rectangle "catalog-service :8081" as CAT {
+  component CatalogApi as capi
+  component "Caching (Proxy)\n-> Resilient (Decorator)\n-> TvMaze (Adapter)" as prov
+  component EpisodeTracker as track
+  database "tracked shows" as tdb
+}
+rectangle "notification-service :8083" as NOT {
+  component NotificationApi as napi
+  component "filter chain +\ndelivery channels" as chain
+  database "inbox" as ndb
+}
+rectangle "RabbitMQ (topic exchange showpulse.events)" as MQ {
+  queue "catalog.subscription-created" as q1
+  queue "subscription.episode-aired" as q2
+  queue "notification.notification-requested" as q3
+}
+cloud "TVmaze\npublic REST API" as tvmaze
+cloud "User webhook" as hook
+
+client -down-> sapi : REST
+client -down-> capi : REST
+client -down-> napi : REST
+
+sapi -down-> mgr
+mgr -down-> sdb
+mgr -right-> capi : sync REST\nGET /shows/{id}
+capi -down-> prov
+prov -right-> tvmaze : HTTPS
+track -down-> tdb
+napi -down-> ndb
+chain -right-> ndb
+chain -down-> hook : POST
+
+mgr -down-> q1 : publish\nsubscription.created
+q1 -up-> track
+track -down-> q2 : publish\nepisode.aired
+q2 -up-> mgr
+mgr -down-> q3 : publish\nnotification.requested
+q3 -up-> chain
+@enduml

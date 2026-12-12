@@ -1,0 +1,58 @@
+@startuml class-catalog
+!include style.iuml
+title ShowPulse - catalog-service: Adapter, Proxy, Decorator (+ circuit breaker)
+
+interface ShowProvider {
+  + search(q : String) : List<ShowInfo>
+  + show(id : int) : Optional<ShowInfo>
+  + episodes(id : int) : Optional<List<EpisodeInfo>>
+}
+class TvMazeShowProvider <<Adapter>> {
+  - baseUrl : String
+  + {static} toShow(s : TvMazeShow) : ShowInfo
+  + {static} toEpisode(e : TvMazeEpisode) : EpisodeInfo
+}
+class CachingShowProvider <<Proxy>> {
+  - ttl : Duration
+  - shows : Map
+  - episodes : Map
+}
+class ResilientShowProvider <<Decorator>> {
+  - breaker : CircuitBreaker
+}
+class CircuitBreaker {
+  - state : CLOSED / OPEN / HALF_OPEN
+  + call(action : Supplier<T>) : T
+}
+ShowProvider <|.. TvMazeShowProvider
+ShowProvider <|.. CachingShowProvider
+ShowProvider <|.. ResilientShowProvider
+CachingShowProvider o--> ShowProvider : delegate
+ResilientShowProvider o--> ShowProvider : delegate
+ResilientShowProvider --> CircuitBreaker
+
+class EpisodeTracker {
+  + track(showId : int, name : String)
+  + scanAll() : int
+  + replayLatest(showId : int) : int
+}
+class TrackedShowRepository
+class TrackedShow {
+  showId : int
+  name : String
+  announcedEpisodeIds : Set<Integer>
+}
+abstract class MessageHandler
+class SubscriptionCreatedHandler
+class CatalogApi {
+  + start(port : int) : RestServer
+}
+MessageHandler <|-- SubscriptionCreatedHandler
+SubscriptionCreatedHandler --> EpisodeTracker
+EpisodeTracker --> ShowProvider
+EpisodeTracker --> TrackedShowRepository
+EpisodeTracker --> MessageBroker
+TrackedShowRepository o--> TrackedShow
+CatalogApi --> ShowProvider
+CatalogApi --> EpisodeTracker
+@enduml

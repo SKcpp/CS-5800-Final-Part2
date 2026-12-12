@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShowPulse</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ccircle cx=%228%22 cy=%228%22 r=%227%22 fill=%22%23e0312b%22/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a live TV control room: calm panels, one red "on air" accent.
+   IDEA: a broadcast monitor wall: viewer, show finder, inbox, and a live log of what crossed the wires.
+   PICTURE: the working panels themselves; posters from TVmaze carry the colour.
+   COLOUR and TYPE: white / near-black, signal red accent, slate support; Archivo.
+   LAYOUT: header with service lights, three columns, full-width activity log; stacks under 1000px. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111316);--panel:light-dark(#f3f4f6,#1a1d22);--ink:light-dark(#14161a,#e8eaee);--mute:light-dark(#5d6470,#9aa3b0);--line:light-dark(#dfe2e7,#2b3038);--red:#e0312b;--ok:light-dark(#11804a,#3ccf86);--warn:light-dark(#9a6200,#f2b84b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Archivo,system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding:16px max(3vw,16px);border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:26px;letter-spacing:-.5px;display:flex;align-items:center;gap:10px;margin-inline-end:auto}
+.onair{width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 25%,transparent)}
+.brand small{font-weight:400;font-size:14px;color:var(--mute);letter-spacing:0}
+.lights{display:flex;flex-wrap:wrap;gap:8px}
+.light{display:flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;white-space:nowrap;text-decoration:none;color:inherit}
+.light i{width:9px;height:9px;border-radius:50%;background:var(--mute)}
+.light.up i{background:var(--ok)}.light.down i{background:var(--red)}
+</style>
+<header>
+  <div class="brand"><span class="onair" aria-hidden="true"></span>ShowPulse <small>new-episode alerts</small></div>
+  <div class="lights" id="lights" aria-label="Service status">
+    <span class="light" data-svc="catalog"><i></i>catalog :8081</span>
+    <span class="light" data-svc="subscription"><i></i>subscription :8082</span>
+    <span class="light" data-svc="notification"><i></i>notification :8083</span>
+    <a class="light" href="http://localhost:15672" target="_blank" rel="noopener"><i style="background:#ff6600"></i>RabbitMQ dashboard ↗</a>
+  </div>
+</header>
+
+<style>
+main{display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,1.6fr) minmax(280px,1.1fr);gap:18px;padding:18px max(3vw,16px)}
+section.p{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:14px;min-height:0}
+h2{margin:0;font-size:18px;font-weight:800}
+h3{margin:4px 0 0;font-size:14px;font-weight:600;color:var(--mute)}
+label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute)}
+input,select{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:0 10px;min-height:42px;font-size:16px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}
+.btn{border:0;border-radius:8px;min-height:42px;padding:0 14px;font-weight:600;background:var(--ink);color:var(--bg)}
+.btn.red{background:var(--red);color:#fff}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn:disabled{opacity:.45;cursor:default}
+.msg{font-size:13px;min-height:1.2em;color:var(--mute)}.msg.err{color:var(--red)}
+.empty{color:var(--mute);font-size:14px;padding:6px 0}
+@media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+  <section class="p" aria-labelledby="h-viewer">
+    <h2 id="h-viewer">1 · Viewer</h2>
+    <label>Signed in as
+      <select id="userSel"><option value="">No users yet: create one below</option></select>
+    </label>
+    <details id="newUser">
+      <summary style="cursor:pointer;font-weight:600">New user</summary>
+      <form id="userForm" style="display:flex;flex-direction:column;gap:10px;margin-top:10px">
+        <label>Name <input name="name" required placeholder="Ana"></label>
+        <label>Alert channel
+          <select name="channel" id="chan">
+            <option value="IN_APP">In-app inbox</option>
+            <option value="EMAIL">Email (simulated)</option>
+            <option value="WEBHOOK">Webhook</option>
+          </select>
+        </label>
+        <label id="emailL" hidden>Email <input name="email" type="email" placeholder="ana@example.com"></label>
+        <label id="hookL" hidden>Webhook URL <input name="webhookUrl" type="url" placeholder="https://…"></label>
+        <div class="row">
+          <label>Quiet from (UTC hour) <input name="quietHoursStart" type="number" min="0" max="23" placeholder="none"></label>
+          <label>Quiet until <input name="quietHoursEnd" type="number" min="0" max="23" placeholder="none"></label>
+        </div>
+        <button class="btn" type="submit">Create user</button>
+        <div class="msg" id="userMsg" role="status"></div>
+      </form>
+    </details>
+    <h3>Following</h3>
+    <div id="following"><div class="empty">Pick a user, then follow a show.</div></div>
+    <button class="btn ghost" id="scanBtn" type="button">Check all followed shows for new episodes</button>
+    <div class="msg" id="followMsg" role="status"></div>
+  </section>
+
+<style>
+.search{display:flex;gap:8px}.search input{flex:1}
+.results{display:flex;flex-direction:column;gap:12px;overflow:auto;max-height:70vh}
+.show{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:12px;align-items:start;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px}
+.poster{width:72px;height:100px;border-radius:6px;background:var(--line);object-fit:cover;display:block}
+.show b{font-size:16px}
+.meta{font-size:13px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0}
+.chip{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+.sum{font-size:13px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:0}
+@media(max-width:520px){.show{grid-template-columns:56px minmax(0,1fr)}.show .btn{grid-column:1/-1}.poster{width:56px;height:78px}}
+</style>
+  <section class="p" aria-labelledby="h-find">
+    <h2 id="h-find">2 · Find a show <span class="meta" style="font-weight:400">from the public TVmaze API</span></h2>
+    <form class="search" id="searchForm">
+      <input id="q" type="search" placeholder="Search shows, e.g. severance" aria-label="Search shows" value="severance">
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <div class="msg" id="searchMsg" role="status"></div>
+    <div class="results" id="results"><div class="empty">Search to see shows.</div></div>
+  </section>
+
+<style>
+.feed{display:flex;flex-direction:column;gap:10px;overflow:auto;max-height:42vh}
+.note{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;border-inline-start:4px solid var(--ok)}
+.note.SILENT{border-inline-start-color:var(--warn)}.note.FAILED{border-inline-start-color:var(--red)}
+.note.fresh{animation:flash 1.6s ease-out}
+@keyframes flash{from{background:color-mix(in srgb,var(--red) 18%,var(--bg))}to{background:var(--bg)}}
+.badge{font-size:11px;font-weight:600;border-radius:4px;padding:1px 6px;border:1px solid var(--line);white-space:nowrap}
+</style>
+  <section class="p" aria-labelledby="h-inbox">
+    <h2 id="h-inbox">3 · Inbox</h2>
+    <div class="feed" id="inbox" aria-live="polite"><div class="empty">Alerts for the selected user appear here.</div></div>
+    <h3>Email outbox (simulated)</h3>
+    <div class="feed" id="emails"><div class="empty">Emails sent to this user appear here.</div></div>
+  </section>
+</main>
+
+<style>
+.log{margin:0 max(3vw,16px) 28px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.log h2{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.log ol{list-style:none;margin:0;padding:6px 0;max-height:260px;overflow:auto;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+.log li{display:grid;grid-template-columns:70px 110px minmax(0,1fr) 46px;gap:10px;padding:3px 16px}
+.log li.story{grid-template-columns:70px minmax(0,1fr);color:var(--mute);font-family:Archivo,system-ui,sans-serif;font-style:italic}
+.log .st{text-align:end;font-weight:600}.log .bad{color:var(--red)}.log .good{color:var(--ok)}
+@media(max-width:600px){.log li{grid-template-columns:minmax(0,1fr) 40px}.log li .t,.log li .s{display:none}.log li.story{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="log" aria-labelledby="h-log">
+  <h2 id="h-log">Live activity <button class="btn ghost" id="clearLog" type="button" style="min-height:32px;font-size:13px">Clear</button></h2>
+  <ol id="log"><li class="story"><span></span><span>Every REST call this page makes shows up here, with notes on the RabbitMQ events it triggers.</span></li></ol>
+</section>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const H = location.hostname || 'localhost';
+const API = {catalog:`http://${H}:8081`, subscription:`http://${H}:8082`, notification:`http://${H}:8083`};
+let users = [], user = null, subs = [], tracked = [], seenNotes = new Set(), firstInbox = true;
+try { const id = Number(localStorage.getItem('sp-user')); if (id) user = {id}; } catch (e) {}
+
+const now = () => new Date().toLocaleTimeString([], {hour:'2-digit', minute:'2-digit', second:'2-digit', hour12:false});
+function log(svc, method, path, status) {
+  const ok = status >= 200 && status < 300;
+  $('log').insertAdjacentHTML('afterbegin', `<li><span class="t">${now()}</span><span class="s">${esc(svc)}</span><span>${esc(method)} ${esc(path)}</span><span class="st ${ok ? 'good' : 'bad'}">${esc(status)}</span></li>`);
+}
+function story(text) {
+  $('log').insertAdjacentHTML('afterbegin', `<li class="story"><span>${now()}</span><span>${esc(text)}</span></li>`);
+}
+async function call(svc, method, path, body, quiet) {
+  let res;
+  try {
+    res = await fetch(API[svc] + path, {method, headers: body ? {'Content-Type':'application/json'} : {}, body: body ? JSON.stringify(body) : undefined});
+  } catch (e) {
+    if (!quiet) log(svc, method, path, 'down');
+    throw new Error(`${svc}-service is not reachable`);
+  }
+  if (!quiet) log(svc, method, path, res.status);
+  const text = await res.text();
+  const data = text ? JSON.parse(text) : null;
+  if (!res.ok) throw new Error((data && data.error) || `HTTP ${res.status}`);
+  return data;
+}
+const setMsg = (id, text, err) => { $(id).textContent = text; $(id).className = 'msg' + (err ? ' err' : ''); };
+
+// ---------- service lights
+async function health() {
+  for (const svc of Object.keys(API)) {
+    const el = document.querySelector(`.light[data-svc="${svc}"]`);
+    try { await call(svc, 'GET', '/health', null, true); el.className = 'light up'; }
+    catch (e) { el.className = 'light down'; }
+  }
+}
+
+// ---------- users
+async function loadUsers() {
+  try { users = await call('subscription', 'GET', '/users', null, true); } catch (e) { users = []; }
+  const sel = $('userSel');
+  sel.innerHTML = users.length
+    ? users.map(u => `<option value="${u.id}">${esc(u.name)} · ${esc(u.channel)}${u.email ? ' · ' + esc(u.email) : ''}</option>`).join('')
+    : '<option value="">No users yet: create one below</option>';
+  if (!users.length) { user = null; $('newUser').open = true; renderUserData(); return; }
+  const keep = user && users.find(u => u.id === user.id);
+  user = keep || users[users.length - 1];
+  sel.value = user.id;
+  try { localStorage.setItem('sp-user', user.id); } catch (e) {}
+}
+$('userSel').addEventListener('change', () => {
+  user = users.find(u => u.id === Number($('userSel').value)) || null;
+  try { localStorage.setItem('sp-user', user ? user.id : ''); } catch (e) {}
+  seenNotes = new Set(); firstInbox = true;
+  refreshUser();
+});
+$('chan').addEventListener('change', () => {
+  $('emailL').hidden = $('chan').value !== 'EMAIL';
+  $('hookL').hidden = $('chan').value !== 'WEBHOOK';
+});
+$('userForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const body = {name: f.get('name'), channel: f.get('channel')};
+  if (f.get('email')) body.email = f.get('email');
+  if (f.get('webhookUrl')) body.webhookUrl = f.get('webhookUrl');
+  if (f.get('quietHoursStart') !== '') body.quietHoursStart = Number(f.get('quietHoursStart'));
+  if (f.get('quietHoursEnd') !== '') body.quietHoursEnd = Number(f.get('quietHoursEnd'));
+  try {
+    const u = await call('subscription', 'POST', '/users', body);
+    user = u; e.target.reset(); $('emailL').hidden = $('hookL').hidden = true;
+    setMsg('userMsg', `Created ${u.name} (id ${u.id}).`);
+    $('newUser').open = false;
+    await loadUsers(); refreshUser();
+  } catch (err) { setMsg('userMsg', err.message, true); }
+});
+
+// ---------- following
+async function refreshUser() {
+  if (!user) { renderUserData(); return; }
+  try { subs = await call('subscription', 'GET', `/users/${user.id}/subscriptions`, null, true); } catch (e) { subs = []; }
+  renderUserData();
+  pollFeeds();
+}
+function renderUserData() {
+  const box = $('following');
+  if (!user) { box.innerHTML = '<div class="empty">Pick a user, then follow a show.</div>'; renderResults(); return; }
+  box.innerHTML = subs.length ? subs.map(s => {
+    const t = tracked.find(x => x.showId === s.showId);
+    return `<div class="note" style="border-inline-start-color:${t ? 'var(--ok)' : 'var(--warn)'}">
+      <b>${esc(s.showName)}</b> <span class="meta">#${s.showId} · ${t ? 'tracked by catalog' : 'waiting for catalog to track…'}</span>
+      <div class="row" style="margin-top:8px">
+        <button class="btn red" data-sim="${s.showId}" type="button">Simulate new episode</button>
+        <button class="btn ghost" data-unf="${s.showId}" type="button">Unfollow</button>
+      </div></div>`;
+  }).join('') : '<div class="empty">Not following anything yet. Search for a show and press Follow.</div>';
+  renderResults();
+}
+$('following').addEventListener('click', async e => {
+  const sim = e.target.closest('[data-sim]'), unf = e.target.closest('[data-unf]');
+  if (sim) {
+    try {
+      const r = await call('catalog', 'POST', `/admin/shows/${sim.dataset.sim}/replay-latest`);
+      if (r.published) {
+        story('catalog-service published episode.aired → subscription-service fans out one notification.requested per follower → notification-service filters and delivers. Watch the inbox.');
+        setMsg('followMsg', 'Announced the latest aired episode again (demo).');
+      } else setMsg('followMsg', 'This show has no aired episodes yet.');
+    } catch (err) { setMsg('followMsg', err.message, true); }
+  }
+  if (unf) {
+    try {
+      await call('subscription', 'DELETE', `/users/${user.id}/subscriptions/${unf.dataset.unf}`);
+      setMsg('followMsg', 'Unfollowed.');
+      refreshUser();
+    } catch (err) { setMsg('followMsg', err.message, true); }
+  }
+});
+$('scanBtn').addEventListener('click', async () => {
+  try {
+    const r = await call('catalog', 'POST', '/admin/scan');
+    setMsg('followMsg', r.published ? `${r.published} new episode(s) announced.` : 'No new episodes have aired since the last check.');
+    if (r.published) story(`catalog-service published ${r.published} episode.aired event(s) on RabbitMQ.`);
+  } catch (err) { setMsg('followMsg', err.message, true); }
+});
+
+// ---------- search
+let lastResults = [];
+$('searchForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const q = $('q').value.trim();
+  if (!q) return;
+  setMsg('searchMsg', 'Searching TVmaze…');
+  try {
+    lastResults = await call('catalog', 'GET', `/shows/search?q=${encodeURIComponent(q)}`);
+    setMsg('searchMsg', `${lastResults.length} result${lastResults.length === 1 ? '' : 's'} for “${q}”.`);
+  } catch (err) { lastResults = []; setMsg('searchMsg', err.message, true); }
+  renderResults();
+});
+function renderResults() {
+  const box = $('results');
+  if (!lastResults.length) { box.innerHTML = '<div class="empty">Search to see shows.</div>'; return; }
+  box.innerHTML = lastResults.map(s => {
+    const following = subs.some(x => x.showId === s.id);
+    const img = /^https:\/\//.test(s.imageUrl || '') ? `<img class="poster" src="${esc(s.imageUrl)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'poster'}))">` : '<div class="poster" aria-hidden="true"></div>';
+    const line = [s.network, s.premiered && s.premiered.slice(0, 4), s.status].filter(Boolean).map(esc).join(' · ');
+    return `<article class="show">${img}<div><b>${esc(s.name)}</b><div class="meta">${line}</div>
+      <div class="chips">${(s.genres || []).map(g => `<span class="chip">${esc(g)}</span>`).join('')}</div>
+      <p class="sum">${esc(s.summary)}</p></div>
+      <button class="btn${following ? ' ghost' : ''}" data-follow="${s.id}" type="button" ${following || !user ? 'disabled' : ''}>${following ? 'Following' : 'Follow'}</button></article>`;
+  }).join('');
+}
+$('results').addEventListener('click', async e => {
+  const b = e.target.closest('[data-follow]');
+  if (!b || !user) return;
+  b.disabled = true;
+  try {
+    await call('subscription', 'POST', `/users/${user.id}/subscriptions`, {showId: Number(b.dataset.follow)});
+    story('subscription-service checked the show with catalog-service (sync REST), stored the subscription and published subscription.created on RabbitMQ. catalog-service consumes it and starts tracking the show.');
+    setMsg('searchMsg', 'Followed.');
+    refreshUser();
+  } catch (err) { setMsg('searchMsg', err.message, true); b.disabled = false; }
+});
+
+// ---------- inbox + emails + tracked (polled)
+async function pollFeeds() {
+  try { tracked = await call('catalog', 'GET', '/tracked', null, true); } catch (e) {}
+  if (!user) return;
+  try {
+    const notes = await call('notification', 'GET', `/users/${user.id}/notifications`, null, true);
+    $('inbox').innerHTML = notes.length ? notes.map(n => {
+      const fresh = !firstInbox && !seenNotes.has(n.id);
+      seenNotes.add(n.id);
+      return `<div class="note ${esc(n.status)}${fresh ? ' fresh' : ''}"><b>${esc(n.showName)} ${esc(n.episode)}</b>
+        <div>${esc(n.message)}</div>
+        <div class="meta"><span class="badge">${esc(n.status)}</span> via ${esc(n.channel)} · ${esc(new Date(n.createdAt).toLocaleString())}</div></div>`;
+    }).join('') : '<div class="empty">No alerts yet. Follow a show, then press “Simulate new episode”.</div>';
+    firstInbox = false;
+  } catch (e) {}
+  try {
+    const me = users.find(u => u.id === user.id);
+    const emails = (await call('notification', 'GET', '/emails', null, true)).filter(m => me && me.email && m.to === me.email);
+    $('emails').innerHTML = emails.length ? emails.slice().reverse().map(m =>
+      `<div class="note"><b>${esc(m.subject)}</b><div class="meta">to ${esc(m.to)}</div><div>${esc(m.body)}</div></div>`).join('')
+      : `<div class="empty">${me && me.email ? 'No emails yet.' : 'This user has no email address.'}</div>`;
+  } catch (e) {}
+  renderFollowingBadges();
+}
+function renderFollowingBadges() {
+  if (!user || !subs.length) return;
+  document.querySelectorAll('#following .note').forEach((el, i) => {
+    const s = subs[i]; if (!s) return;
+    const t = tracked.find(x => x.showId === s.showId);
+    el.style.borderInlineStartColor = t ? 'var(--ok)' : 'var(--warn)';
+    const meta = el.querySelector('.meta');
+    if (meta) meta.textContent = `#${s.showId} · ${t ? 'tracked by catalog' : 'waiting for catalog to track…'}`;
+  });
+}
+$('clearLog').addEventListener('click', () => { $('log').innerHTML = ''; });
+
+// ---------- start
+(async () => {
+  await health();
+  await loadUsers();
+  await refreshUser();
+  $('searchForm').requestSubmit();
+  setInterval(health, 4000);
+  setInterval(pollFeeds, 2000);
+})();
+}
+</script>
+</body>
+</html>
